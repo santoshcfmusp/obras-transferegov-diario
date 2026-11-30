@@ -9,7 +9,7 @@ Este repositório combina três ZIPs públicos do [Transferegov](https://api-pub
 3. Em **Actions → Atualizar obras do Transferegov**, execute **Run workflow** uma vez. Confirme que os arquivos `dados/lista_obras.csv`, `dados/status.json` e `dados/atividade.json` foram publicados.
 4. No Excel 365, abra **Dados → Obter Dados → De Outras Fontes → Consulta Nula → Editor Avançado** e cole o conteúdo de `power-query.m`. Configure a origem como **Anônima** quando solicitado.
 
-O agendamento ocorre diariamente às **06h23 de Brasília**. `status.json` registra a última coleta bem-sucedida. `atividade.json` registra **toda tentativa**, inclusive quando a coleta falha, gerando um commit diário para manter atividade no repositório. A execução agendada do GitHub pode atrasar ou deixar de ocorrer; confira a data em `atividade.json` e as falhas na aba **Actions**. Se o GitHub desativar o agendamento, será necessária reativação pela interface. Um commit automático reduz o risco de inatividade, mas não substitui uma supervisão externa do agendamento.
+O agendamento ocorre diariamente às **10h30 de Brasília**. `status.json` registra a última coleta bem-sucedida. `atividade.json` registra **toda tentativa**, inclusive quando a coleta falha, gerando um commit diário para manter atividade no repositório. A execução agendada do GitHub pode atrasar ou deixar de ocorrer; confira a data em `atividade.json` e as falhas na aba **Actions**. Se o GitHub desativar o agendamento, será necessária reativação pela interface. Um commit automático reduz o risco de inatividade, mas não substitui uma supervisão externa do agendamento.
 
 ## Dados e limites
 
