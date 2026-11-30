@@ -1,0 +1,44 @@
+name: Atualizar obras do Transferegov
+
+on:
+  schedule:
+    - cron: '23 9 * * *' # 06h23 em Brasília (UTC-3)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-obras
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Baixar, validar e consolidar
+        id: coleta
+        run: python atualizar.py
+      - name: Registrar tentativa e manter atividade no repositório
+        if: always()
+        env:
+          RESULTADO_COLETA: ${{ steps.coleta.outcome }}
+        run: |
+          mkdir -p dados
+          printf '{"ultima_tentativa_utc":"%s","resultado":"%s","run_id":"%s"}\n' \
+            "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$RESULTADO_COLETA" "$GITHUB_RUN_ID" \
+            > dados/atividade.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A dados
+          if ! git diff --cached --quiet; then
+            git commit -m "Registra coleta de obras $(date -u +%F)"
+            git push
+          fi
