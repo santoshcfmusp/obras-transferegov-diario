@@ -2,7 +2,8 @@ name: Atualizar obras do Transferegov
 
 on:
   schedule:
-    - cron: '23 9 * * *' # 06h23 em Brasília (UTC-3)
+    - cron: '30 10 * * *'
+      timezone: 'America/Sao_Paulo'
   workflow_dispatch:
 
 permissions:
