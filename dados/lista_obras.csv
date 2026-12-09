@@ -1452,7 +1452,7 @@
 875139;1330650;6760;PAVIMENTAÇÃO CBUQ GERÔNIMO GARCIA;Normal;;;29/10/2020;;;
 870175;1330669;26026;MUSEU DE PARINTINS;Normal;;;30/03/2020;;;
 873956;1330681;693;CRAS;Normal;;;11/12/2018;;;
-864375;1330692;9379;0;Normal;;;06/11/2019;;;
+864375;1330692;9379;00;Normal;;;06/11/2019;;;
 867726;1330693;2458;Pavimentação de ruas do Loteamento José Reinaldo;Normal;;;13/11/2019;;;
 875266;1330695;7207;Implantação de 04 (quatro) Sistemas Simplificados;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;31/12/2020;;;;
 875366;1330696;6433;PAVIMENTAÇÃO EM BLOQUETES DE CONCRETO.;Normal;;;21/11/2020;;;
@@ -2428,7 +2428,7 @@
 870776;1333199;1013;Praça da Palmeira I;Normal;;;26/03/2019;;;
 875634;1333201;9192;Construção de Praça Pública;Normal;;;09/12/2019;;;
 866669;1333202;4476;Pavimentação Asfáltica R. José Guilherme Schneider;Normal;;;13/05/2019;;;
-868481;1333204;8733;0;Normal;;;17/07/2019;;;
+868481;1333204;8733;00;Normal;;;17/07/2019;;;
 870778;1333205;8199;PORTAL;Normal;;;01/07/2019;;;
 872775;1333207;8918;Centro Público de Convivência;Normal;;;23/01/2020;;;
 866671;1333210;3039;Pavimentação de vias públicas com drenagem pluvial;Normal;;;07/01/2019;;;
@@ -34575,7 +34575,7 @@
 940391;1750856;118904;Pavimentação da Rua Belo Horizonte;Normal;;;20/10/2023;24585;Emitida;2025-10-31
 936773;1750942;113065;RECUPERAÇÃO DE ESTRADAS VICINAIS DE ACESSO;Normal;;;;;Não Emitida;
 928751;1750975;121142;Pavimentação de Diversas Ruas;Normal;;;22/11/2023;23805;Emitida;2025-09-24
-937235;1751062;133158;Pavimentação no Perímetro Urbano em Porto Acre/AC.;Normal;;;27/05/2025;;Não Emitida;
+937235;1751062;133158;Pavimentação no Perímetro Urbano em Porto Acre/AC.;Normal;;;27/05/2025;38901;Emitida;2026-12-08
 927757;1751092;88939;retroescavadeira;Normal;;;09/11/2022;;;
 928699;1751133;135524;Construção de Portais e Totens Turísticos;Normal;;;29/11/2024;29656;Emitida;2026-04-13
 931467;1751141;121690;Pavimentação Asfáltica na ERS 211;Normal;;;14/08/2023;13335;Emitida;2023-12-04
@@ -35885,7 +35885,7 @@
 937090;1786156;115433;Construção de Galerias de Concreto;Normal;;;05/09/2023;14414;Emitida;2024-01-08
 934210;1786188;132810;Pav. Ruas Carlos D. de Andrade e Sem Denominação;Normal;;;20/11/2023;36756;Emitida;2026-10-26
 934891;1786214;100451;Recapeamento Asfáltico em Vias Públicas Urbanas;Normal;;;;9965;Emitida;2023-05-30
-937164;1786260;116276;Pavimentação Asfáltica em via urbana com drenagem;Normal;;;06/06/2023;;Não Emitida;
+937164;1786260;116276;Pavimentação Asfáltica em via urbana com drenagem;Normal;;;06/06/2023;38908;Emitida;2026-12-08
 934873;1786265;164056;Recape Asfáltico Jardim União;Normal;;;20/12/2024;28469;Emitida;2026-03-12
 937375;1786376;126185;CONSTRUÇÃO TERMINAL RODOVIÁRIO- 2º ETAPA;Normal;;;03/11/2023;20563;Emitida;2025-02-14
 937262;1786431;125267;CONST. CAMPO FUTEBOL SOCIETY  BAIRRO VISTA ALEGRE;Normal;;;28/11/2023;19611;Emitida;2024-12-03
@@ -38799,7 +38799,8 @@
 942192;1870022;165416;IMPLANTAÇÃO DE GERAÇÃO FOTOVOLTAICA NA UFRR;Normal;;;12/02/2026;;;
 ;1870029;128449;PAVIMENTAÇÃO ASFÁLTICA EM VIAS URB. C DRENAG E CAL;;;;;;;
 943053;1870031;135103;Pavimentação no conjunto portal da cidade;Normal;;;12/01/2024;19841;Emitida;2024-12-16
-941827;1870032;166234;Construção de Pórticos e Implantação de Sinalização Turística;Normal;;;18/03/2026;;Não Emitida;
+941827;1870032;166234;Construção de Pórticos e Implantação de Sinalização Turística;Normal;;;18/03/2026;38904;Emitida;2026-12-08
+941827;1870032;166234;Construção de Pórticos e Implantação de Sinalização Turística;Normal;;;18/03/2026;38905;Emitida;2026-12-08
 942473;1870045;150367;Construção de prédio público;Normal;;;03/09/2025;;;
 ;1870052;127231;RECUPERAÇÃO DE ESTRADAS;;;;;;;
 941594;1870053;162982;Centro de Eventos;Normal;;;17/03/2026;;;
@@ -42522,7 +42523,7 @@
 948355;1928552;158675;REFORMA DO CRAS;Normal;;;20/06/2025;29510;Emitida;2026-04-08
 948359;1928555;159128;CONSTRUÇÃO DE CRAS;Normal;;;20/06/2025;30527;Emitida;2026-05-07
 948356;1928561;158673;CONSTRUÇÃO DE CRAS;Normal;;;11/04/2025;24114;Emitida;2025-10-08
-955083;1928564;131607;Ampliação do Sistema de Esgotamento Sanitário;Normal;;;27/06/2025;38653;Emitida;2026-12-01
+955083;1928564;131607;Ampliação do Sistema de Esgotamento Sanitário;Normal;;;27/06/2025;;Não Emitida;
 948353;1928566;159062;CONSTRUÇÃO DE CRAS;Normal;;;23/12/2025;33796;Emitida;2026-06-26
 948999;1928572;139638;PAVIMENTAÇÃO DE VIAS PÚBLICAS;Normal;;;27/11/2025;33836;Emitida;2026-06-26
 ;1928578;132459;Construção de Poço Artesiano na Gleba Cachoeirão;;;;;;;
@@ -42976,7 +42977,7 @@
 ;1934193;137085;Poços 2023;;;;;;;
 950247;1934196;140474;Construção de arquibancadas e sanitários;Liminar Judicial;;;05/05/2025;28651;Emitida;2026-03-17
 952757;1934206;143088;Pavimentaçao e drenagem no município;Normal;;;18/11/2024;24991;Emitida;2025-11-14
-953642;1934216;227037;PROJETO;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio, Termo de Referência e demais itens da CLÁUSULA TERCEIRA - DA CONDIÇÃO SUSPENSIVA;08/11/2026;;;;
+953642;1934216;227037;PROJETO;Normal;;;08/12/2026;;;
 ;1934219;133900;Construção de Saneamento no Estado de Mato Grosso;;;;;;;
 950248;1934224;150497;CONSTRUÇÃO DE CALÇADA RECANTO DOS IPÊS II;Normal;;;10/06/2024;22522;Emitida;2025-07-21
 951468;1934226;158372;Construção de cobertura da PISTA DE SKATE;Normal;;;03/11/2025;;;
@@ -44551,7 +44552,7 @@
 953669;1949947;191437;CONSTRUÇÃO DE CREAS - PALMEIRA DAS MISSÕES;Normal;;;10/12/2025;35368;Emitida;2026-07-03
 954320;1949965;151139;PAVIMENTAÇÃO DE VIAS URBANAS EM AUGUSTO CORREA;Normal;;;26/02/2025;;;
 953264;1949974;195440;Obra multisetorial Ana Nery;Normal;;;02/06/2026;;;
-953266;1949980;183914;LIM49-Parazitologia;Normal;;;05/01/2026;;Não Emitida;
+953266;1949980;183914;LIM49-Parazitologia;Normal;;;05/01/2026;38869;Emitida;2026-12-08
 955484;1950006;146317;Recuperação e Manutenção de Estradas Vicinais;Normal;;;04/07/2024;19410;Emitida;2024-11-13
 953325;1950015;173773;Reforma elétrica Hemocentro RP/Fernandópolis;Normal;;;26/05/2025;26071;Emitida;2025-12-23
 953617;1950030;151412;Modernização do sistema de abastecimento de água;Normal;;;30/09/2025;29595;Emitida;2026-04-10
@@ -46722,7 +46723,7 @@
 961066;1973184;176286;Construção de Escola – FNDE – Escola 13 Salas.;Normal;;;23/04/2025;29986;Emitida;2026-04-23
 959946;1973185;173942;CONSTRUÇÃO DE ESCOLA EM TEMPO INTEGRAL;Normal;;;28/07/2025;;;
 958920;1973187;175984;Escola no distrito de Rive;Normal;;;24/04/2025;30227;Emitida;2026-04-29
-972440;1973192;230086;BARRACÃO INDUSTRIAL;Normal;;;18/06/2026;;;
+972440;1973192;230086;BARRACÃO INDUSTRIAL;Normal;;;18/06/2026;;Não Emitida;
 965522;1973195;166929;Creche Sagrada Família;Normal;;;26/03/2025;23699;Emitida;2025-09-19
 959900;1973196;152943;Construção Escola de Tempo Integral;Normal;;;11/02/2025;23890;Emitida;2025-09-26
 961105;1973202;149654;Construção de Creche e Escola de Educação Infantil;Normal;;;29/11/2024;27335;Emitida;2026-02-10
@@ -47739,7 +47740,7 @@
 ;1976901;149485;CONSTRUÇÃO DE UMA CRECHE TIPO -01;;;;;;;
 959644;1976904;168084;CONSTRUÇÃO DE QUADRA;Normal;;;25/02/2025;22408;Emitida;2025-07-16
 959580;1976918;206153;Construção de Complexo Esportivo e Lazer no Município de Franco da Rocha/SP;Normal;;;03/12/2025;38110;Emitida;2026-11-13
-959389;1976922;175628;Pavimentação de Estrada Vicinal;Normal;;;23/12/2025;35250;Emitida;2026-07-03
+959389;1976922;175628;Pavimentação de Estrada Vicinal;Normal;;;23/12/2025;;Não Emitida;
 968149;1976924;185057;Creche e Escola de Educação Infantil Manoel Alves;Normal;;;31/03/2026;;;
 962179;1976925;177488;Construção de Escola em Tempo Integral - Luziania;Normal;;;23/10/2025;32294;Emitida;2026-06-12
 967494;1976926;179233;Jardim Maracanã;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;29/08/2025;;;;
@@ -48076,12 +48077,12 @@
 961871;1978402;165150;Construção de Creche Pré-escola Tipo I;Normal;;;29/04/2025;29227;Emitida;2026-03-31
 967456;1978405;173697;Creche tipo 2 FNDE - Santa Maria das Barreiras -PA;Normal;;;02/07/2025;27073;Emitida;2026-02-02
 965588;1978409;178718;Construção de Escola em Tempo Integral - sede;Normal;;;30/07/2025;32743;Emitida;2026-06-17
-961038;1978413;165207;NOVA CEMEI - R. SANTOS SILVA;Normal;;;24/12/2025;;;
+961038;1978413;165207;NOVA CEMEI - R. SANTOS SILVA;Normal;;;24/12/2025;;Não Emitida;
 961610;1978415;171910;Ampliação e reforma de quadra;Normal;;;05/05/2025;25270;Emitida;2025-11-26
 962172;1978423;154493;Escola em Tempo Integral Cantagalo - Anchieta-ES;Normal;;;30/05/2025;;;
 962654;1978428;173279;Construção Creche Tipo 1 - Parque;Normal;;;27/03/2025;25052;Emitida;2025-11-17
 962224;1978429;150640;Palácio Conde dos Arcos;Normal;;;13/03/2025;;;
-959380;1978437;196978;PAVIMENTAÇÃO DE VIAS (ESTRADAS VICINAIS);Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Plano de Sustentabilidade e Licença ambiental (se for o caso).;26/06/2027;;;;
+959380;1978437;196978;PAVIMENTAÇÃO DE VIAS (ESTRADAS VICINAIS);Normal;;;08/12/2026;;;
 964213;1978438;172212;CEI Criança Feliz;Normal;;;12/05/2025;27645;Emitida;2026-02-20
 967465;1978439;170000;Construção de Creche no Bairro Centro no Município;Normal;;;02/04/2025;23511;Emitida;2025-09-10
 962215;1978442;152683;Teatro Goiânia;Normal;;;26/02/2025;;;
@@ -48788,7 +48789,7 @@
 963765;1984292;195292;Construção e Urbanização da Praça e Pavimentação;Normal;;;25/09/2025;;Não Emitida;
 964365;1984297;167246;Construção de Campo de Futebol.;Normal;;;19/02/2026;;;
 965341;1984313;184727;RECAPEAMENTO POCINHOS DO RIO VERDE;Normal;;;24/07/2025;24808;Emitida;2025-11-07
-965247;1984319;153060;Regularização fundiária;Normal;;;30/05/2025;;Não Emitida;
+965247;1984319;153060;Regularização fundiária;Normal;;;30/05/2025;38895;Emitida;2026-12-08
 964519;1984320;174182;Comunidade Prainha e Fibra;Normal;;;22/05/2025;30763;Emitida;2026-05-14
 964722;1984323;173212;REGULARIZAÇÃO FUNDIÁRIA URBANA/ COMUNIDADE SINHÁ-1;Normal;;;03/04/2025;28998;Emitida;2026-03-25
 959441;1984337;164324;OBRA DO AUDITÓRIO DE PORTO NACIONAL/TO;Normal;;;27/11/2024;;;
@@ -48881,7 +48882,7 @@
 963050;1984987;157436;Pavimentação em vias públicas urbanas;Normal;;;26/03/2025;23883;Emitida;2025-09-26
 961552;1984991;207536;REVITALIZAÇÃO DA ORLA DO LAGO DE JAVARY;Normal;;;22/12/2025;36189;Emitida;2026-07-03
 971894;1984993;199099;PAVIMENTAÇÃO DE VIAS PÚBLICAS DE ALIANÇA/PE;Normal;;;08/01/2026;37693;Emitida;2026-11-03
-961825;1984997;181317;Recapeamento Asfáltico Av.Dutra - Jd.Emília;Normal;;;18/07/2025;;;
+961825;1984997;181317;Recapeamento Asfáltico Av.Dutra - Jd.Emília;Normal;;;18/07/2025;38891;Emitida;2026-12-08
 963743;1985002;179195;ETAPA 02 - GINÁSIO ALTO PEDREGAL;Normal;;;13/05/2025;26312;Emitida;2025-12-31
 962450;1985005;213630;Reforma de quadras esportivas;Liminar Judicial;;;09/03/2026;37702;Emitida;2026-11-04
 966324;1985014;162702;PAVIMENTAÇÃO DE RUAS;Normal;;;14/11/2024;21365;Emitida;2025-05-29
@@ -49493,7 +49494,7 @@
 963727;1989347;173494;CASA DO ARTESANATO ACREANO;Normal;;;28/04/2025;;;
 965991;1989348;152706;REGULARIZAÇÃO FUNDIÁRIA URBANA, BaIRRO Arco-íris,;Normal;;;26/03/2025;23588;Emitida;2025-09-12
 962998;1989350;169648;Praça do Lago do Amor;Normal;;;28/04/2025;;;
-962913;1989361;213772;Construção de Portais, no município de Bodocó/PE;Normal;;;19/03/2026;;;
+962913;1989361;213772;Construção de Portais, no município de Bodocó/PE;Normal;;;19/03/2026;;Não Emitida;
 962649;1989366;174197;Quadra Poliesportiva no Município de Sanharó/PE.;Normal;;;01/04/2025;;;
 962727;1989370;174820;Construção de Campo de Futebol;Normal;;;29/09/2025;;;
 963985;1989378;174822;Construção de Portal no Município de Sanharó/PE;Normal;;;29/12/2025;;;
@@ -49774,7 +49775,7 @@
 964838;1991463;153344;REGULARIZAÇÃO FUNDIÁRIA MUNICÍPIO DE OLINDA-PE;Normal;;;17/09/2025;;;
 966264;1991465;164418;REURB COMPLEXO TAIÇOCA EM NOSSA SENHORA DO SOCORRO;Normal;;;22/11/2024;21737;Emitida;2025-06-18
 966268;1991468;160266;Contenção de Encosta - Niterói;Normal;;;03/10/2025;;;
-964831;1991469;160366;Palmares e Bueno;Normal;;;04/12/2024;;Não Emitida;
+964831;1991469;160366;Palmares e Bueno;Normal;;;04/12/2024;38877;Emitida;2026-11-16
 964515;1991475;195602;Urbanização da ADE Helena Greco;Normal;;;28/04/2026;;Não Emitida;
 964703;1991484;168674;Regularização Fundiária Urbana em áreas urbanas;Normal;;;29/12/2024;23758;Emitida;2025-09-22
 964748;1991491;165674;"Regularização Fundiária Jd Layr; Planalto/Cerradão";Normal;;;19/05/2025;35966;Emitida;2026-07-03
@@ -49936,7 +49937,7 @@
 ;1992228;153900;estradas vicinais;;;;;;;
 961585;1992267;160549;Construção Nova Maternidade - Etapa 3;Normal;;;28/05/2025;30944;Emitida;2026-05-19
 963628;1992308;157798;Antigo Mercadão;Normal;;;15/10/2025;38495;Emitida;2026-11-25
-963380;1992313;177325;Hotel Internacional;Normal;;;22/12/2025;;;
+963380;1992313;177325;Hotel Internacional;Normal;;;22/12/2025;;Não Emitida;
 963925;1992323;160080;Antiga Prefeitura;Normal;;;16/01/2026;;Não Emitida;
 963930;1992324;173449;CASA DO ARTESÃO;Normal;;;23/09/2025;36299;Emitida;2026-07-24
 963807;1992325;187967;Casarão da comissão Mista;Normal;;;17/11/2026;;;
@@ -50275,7 +50276,7 @@
 971590;1997387;196988;Mercado Municipal;Normal;;;03/12/2025;32113;Emitida;2026-06-11
 965787;1997399;214085;PAVIMENTAÇÃO DA RUA DOS DOURADOS;Normal;;;02/02/2026;32785;Emitida;2026-06-17
 966161;1997426;165105;PAVIMENTAÇÃO EM PARALELEPÍPEDO;Normal;;;29/01/2025;22584;Emitida;2025-07-25
-971856;1997521;185651;RECAPEAMENTO ASFÁLTICO MARCO VISUAL E OUTROS;Normal;;;04/03/2026;;;
+971856;1997521;185651;RECAPEAMENTO ASFÁLTICO MARCO VISUAL E OUTROS;Normal;;;04/03/2026;38887;Emitida;2026-12-08
 971508;1997547;172198;Calçamento Rua I - Vila Tancredo Neves;Normal;;;20/03/2025;22610;Emitida;2025-07-28
 965788;1997550;214691;Recapeamento asfáltico em CBUQ em diversas vias do Município de Presidente Olegário;Normal;;;06/02/2026;;;
 966162;1997579;217761;Pavimentação no municipio de Planaltina-Go;Liminar Judicial;;;11/03/2026;38368;Emitida;2026-11-23
@@ -51269,7 +51270,7 @@
 968560;2012196;160923;Drenagem Urbana no Bairro Kennedy em Caruaru-PE;Normal;;;19/11/2025;35028;Emitida;2026-07-02
 968590;2012198;179765;AMPLIAÇÃO DO ESGOTAMENTO SANITÁRIO;Normal;;;01/12/2025;;;
 968201;2012199;189396;AMPLIAÇÃO DO SAS NO MUNICÍPIO DE ABRE CAMPO/MG;Normal;;;29/04/2026;;;
-968267;2012242;160538;Sistema de Esgotamento Sanitário;Normal;;;02/03/2026;38796;Emitida;2026-12-04
+968267;2012242;160538;Sistema de Esgotamento Sanitário;Normal;;;02/03/2026;;Não Emitida;
 969584;2012244;164820;Reservatórios de Concreto;Normal;;;10/02/2026;;Não Emitida;
 968213;2012246;206301;Implantação de Sistema de Abastecimento de Água em Comunidades Urbana no município de Cocal-PI.;Normal;;;29/04/2026;;;
 968270;2012259;183950;IMPLANTAÇÃO DA REDE COLETORA DE ESGOTO SANITÁRIO;Normal;;;29/04/2026;;;
@@ -51967,7 +51968,7 @@
 969537;2030132;196062;REFORMA SANTA CASA DE BATATAIS;Normal;;;23/12/2025;38201;Emitida;2026-11-17
 ;2030203;165909;Melhoramento da estrada do Judas;;;;;;;
 969546;2030239;172571;HOSPITAL DA MULHER E MATERNIDADE DE ARAGUATINS/TO;Normal;;;06/05/2025;35906;Emitida;2026-07-03
-974429;2030363;189017;CONSTRUÇÃO DE UNIDADES HABITACIONAIS;Normal;;;17/11/2025;;Não Emitida;
+974429;2030363;189017;CONSTRUÇÃO DE UNIDADES HABITACIONAIS;Normal;;;17/11/2025;38898;Emitida;2026-12-08
 970250;2030364;167759;Provisão de Unidades Habitacionais para o municí;Normal;;;21/11/2025;29056;Emitida;2026-03-26
 974278;2030369;187736;CONSTRUÇÃO DE UNIDADES HABITACIONAIS;Normal;;;18/11/2025;;Não Emitida;
 974520;2030372;166465;Residencial Minha Casa Minha Vida;Normal;;;22/09/2025;;;
@@ -52473,7 +52474,7 @@
 974575;2031701;188114;Construção de 25 Unidades Habitacionais;Normal;;;29/08/2025;27213;Emitida;2026-02-05
 974739;2031705;184169;Conjunto Habitacional Alvorada Werneck;Normal;;;26/12/2025;;;
 969924;2031706;171551;Casa da Mulher Brasileira;Normal;;;23/01/2026;;;
-974640;2031707;191590;FNHIS 25 CASA;Normal;;;16/12/2025;;Não Emitida;
+974640;2031707;191590;FNHIS 25 CASA;Normal;;;16/12/2025;38870;Emitida;2026-12-08
 974500;2031708;166573;EXECUÇÃO DE UNIDADES HABITACIONAIS ITIRAPINA;Normal;;;22/10/2025;35789;Emitida;2026-07-03
 970218;2031709;204342;UNIDADES HABITACIONAIS;Normal;;;11/06/2026;38831;Emitida;2026-12-07
 974217;2031714;183882;Loteamento Boa Vista;Normal;;;28/08/2025;31013;Emitida;2026-05-20
@@ -52802,8 +52803,8 @@
 973947;2033045;168233;PAC RESÍDUOS SÓLIDOS;Normal;;;29/12/2025;;Não Emitida;
 974646;2033047;187147;Construção de Casas de Interesse  Social;Normal;;;18/12/2025;35391;Emitida;2026-07-03
 974776;2033048;186388;Construção de Unidades Habitacionais no Municípi;Normal;;;28/10/2025;35124;Emitida;2026-07-03
-974653;2033050;189473;Construção de Unidades habitacionais;Normal;;;01/12/2025;;Não Emitida;
-973974;2033055;167045;CTR IRARÁ;Normal;;;28/05/2026;;;
+974653;2033050;189473;Construção de Unidades habitacionais;Normal;;;01/12/2025;38879;Emitida;2026-12-08
+973974;2033055;167045;CTR IRARÁ;Normal;;;28/05/2026;38907;Emitida;2026-12-08
 974130;2033063;180522;CONSTRUÇÃO DE 25 UNIDADES HABITACIONAIS MCMV;Normal;;;10/11/2025;30105;Emitida;2026-04-27
 974538;2033067;185533;Minha Casa, Minha Vida - MCMV FNHIS Sub 50;Normal;;;27/10/2025;31791;Emitida;2026-06-05
 974218;2033069;167052;Construção de Unidades Habitacionais no Município;Normal;;;13/08/2025;36431;Emitida;2026-05-08
@@ -53384,7 +53385,7 @@
 972678;2038610;181750;CEU São Sebastião do Caí;Normal;;;27/08/2025;29065;Emitida;2026-03-26
 ;2038612;170811;QUADRA POLIESPORTIVA SANTA MARIA;;;;;;;
 972680;2038613;181778;CEU Viamão;Normal;;;23/09/2025;36116;Emitida;2026-07-03
-973207;2038658;174972;Recuperação de estradas vicinais - assentamento;Cláusula Suspensiva;Projeto de Engenharia;30/12/2026;;;;
+973207;2038658;174972;Recuperação de estradas vicinais - assentamento;Normal;;;08/12/2026;;;
 ;2038667;168331;Casa do Mel;;;;;;;
 972085;2038686;176598;RECUPERAÇÃO E MANUTENÇÃO DE ESTRADA VICINAL;Normal;;;05/05/2025;24222;Emitida;2025-10-13
 972300;2038818;168499;Aquisição de máquinas e equipamentos;Normal;;;31/03/2025;;;
@@ -53507,7 +53508,7 @@
 973993;2053836;239413;RECONSTITUIÇÃO - CRAS CENTRO;Normal;;;13/11/2026;;;
 973998;2053840;197163;CONSTRUÇÃO DE CENTRO DE REFERENCIA DE ASSISTENCIA SOCIAL – CRAS;Normal;;;10/03/2026;31475;Emitida;2026-05-28
 973995;2053845;239411;RECONSTITUIÇÃO - ABRIGO MUNICIPAL MARLENE;Normal;;;13/11/2026;;;
-974009;2053883;181599;Reforma de Centro de Referencia de Assistencia Social - CRAS;Liminar Judicial;;;31/07/2026;;;
+974009;2053883;181599;Reforma de Centro de Referencia de Assistencia Social - CRAS;Liminar Judicial;;;31/07/2026;;Não Emitida;
 ;2054139;178143;PAVIMENTAÇÃO DE ACESSO AO DISTRITO DE SÃO JOÃO;;;;;;;
 974866;2054162;183853;REFORMA DO CRAS;Normal;;;27/03/2026;36858;Emitida;2026-10-26
 973926;2054178;185809;REFORMA DO ESTADIO MUNICIPAL;Normal;;;23/08/2025;30354;Emitida;2026-05-05
@@ -53927,7 +53928,7 @@
 975149;2070739;215093;Pavimentação de vias urbanas no município de MARAGOGIPE/BA;Normal;;;10/03/2026;37779;Emitida;2026-11-05
 987542;2070768;219184;PROJETO DE REVITALIZAÇÃO DO ENTORNO DO GINÁSIO 2ª ETAPA;Normal;;;31/03/2026;33237;Emitida;2026-06-23
 978076;2070778;212299;CONSTRUÇÃO DA PRAÇA DO VENEZÃO;Normal;;;24/02/2026;33635;Emitida;2026-06-25
-991028;2070785;224484;Ampliação e revitalização da praça pública na Comunidade Água Limpa;Normal;;;10/06/2026;;;
+991028;2070785;224484;Ampliação e revitalização da praça pública na Comunidade Água Limpa;Normal;;;10/06/2026;;Não Emitida;
 975097;2070793;215432;CONSTRUÇÃO DE PRAÇA (PRAÇA DA BIBLIA);Normal;;;15/06/2026;;;
 ;2070794;181102;Obras complementares;;;;;;;
 ;2070806;181110;pavimentação de ruas;;;;;;;
@@ -53938,7 +53939,7 @@
 987544;2070833;225532;Requalificação da Praça Aldemário Pinheiro;Normal;;;03/06/2026;;;
 982897;2070856;240159;Rua Josefa Pires de Lima;Normal;;;01/12/2026;;;
 ;2070863;191538;ADEQUAÇÃO DE ESTRADAS VICINAIS;;;;;;;
-991030;2070878;224742;AMPLIAÇÃO E REVITALIZAÇÃO DA PRAÇA PRAÇA SEBASTIÃO BARTOLOMEU DE SOUZA;Normal;;;11/05/2026;;;
+991030;2070878;224742;AMPLIAÇÃO E REVITALIZAÇÃO DA PRAÇA PRAÇA SEBASTIÃO BARTOLOMEU DE SOUZA;Normal;;;11/05/2026;38880;Emitida;2026-12-08
 983037;2070879;219178;PROJETO DE REVITALIZAÇÃO DO ENTORNO DO GINÁSIO DE ESPORTES 1ª ETAPA;Normal;;;31/03/2026;33227;Emitida;2026-06-23
 983038;2070895;216831;Requalificação de praças públicas no município de Jussari – BA;Normal;;;17/03/2026;34136;Emitida;2026-06-30
 ;2070903;192015;RAMAL BOA SORTE;;;;;;;
@@ -54010,7 +54011,7 @@
 975105;2071439;221667;Reforma e Urbanização de Praça do Município de Santo Antônio do Tauá.;Sob Liminar Judicial e Cláusula Suspensiva;Projeto de Engenharia e Licenciamento Ambiental Prévio;18/06/2027;;;;
 987561;2071442;217038;Revitalização da Praça Estrada do Feijão e da Praça Estrada da Chapada;Normal;;;27/02/2026;32325;Emitida;2026-06-12
 ;2071447;181927;VISCINAL MA 106_POV. JACARÉ AO POV. SÃO PEDRO;;;;;;;
-987565;2071482;227019;CONSTRUÇÃO DE PRAÇA PÚBLICA NO BAIRRO BELA VISTA;Normal;;;21/05/2026;;;
+987565;2071482;227019;CONSTRUÇÃO DE PRAÇA PÚBLICA NO BAIRRO BELA VISTA;Normal;;;21/05/2026;;Não Emitida;
 987566;2071497;214770;Construção de uma praça em Pedra Vermelha;Normal;;;16/03/2026;36541;Emitida;2026-06-19
 ;2071501;190113;POV. JAPEÚ_CAMURÍTIUA.;;;;;;;
 975818;2071528;228615;Requalificação do Parque da cidade no Bairro Pindobal, no município de Cipó BA;Normal;;;08/06/2026;37214;Emitida;2026-10-26
@@ -54135,7 +54136,7 @@
 975250;2074849;218305;Centro de Lazer José dos Santos Lopes (Zeca Lopes);Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de sustentabilidade;26/12/2026;;;;
 976275;2074852;237112;Construção de calçadas com Piso Drenante em Áreas Verdes;Normal;;;29/09/2026;;;
 976310;2074855;198373;Praça Ubaldo Salgado Pereira;Normal;;;30/10/2025;32808;Emitida;2026-06-18
-991036;2074866;230094;Reabilitação de áreas urbanas no Município Irará - Bahia;Liminar Judicial;;;14/08/2026;;Não Emitida;
+991036;2074866;230094;Reabilitação de áreas urbanas no Município Irará - Bahia;Liminar Judicial;;;14/08/2026;38906;Emitida;2026-12-08
 975872;2074868;205298;URBANIZAÇÃO DE ORLA LACUSTRE NO MUNICÍPIO DE BANNACH/PA;Normal;;;01/06/2026;37630;Emitida;2026-11-03
 975134;2074869;189590;REVITALIZAÇÃO DE ESPAÇOS PÚBLICOS;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;31/12/2026;;;;
 975133;2074879;199813;URBANIZAÇÃO DO CALCADÃO DO COMERCIO;Normal;;;21/11/2025;36980;Emitida;2026-10-26
@@ -54670,7 +54671,7 @@
 991019;2099634;233708;PAVIMENTAÇÃO, REVITALIZAÇÃO E SERVIÇOS COMPLEMENTARES EM VIAS PÚBLICAS DO MUNICIPIO DE TUCUMÃ/PA.;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;30/12/2028;;;;
 976482;2099637;219590;Construção e reforma de praças na localidade dos Bairros Planalto do Norte, Alto São Francisco, Flecheiras e Canaã no município de Trairi-CE;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade.;30/07/2028;;;;
 976479;2099651;218134;PAVIMENTAÇÃO DE VIAS URBANAS;Normal;;;23/04/2026;33300;Emitida;2026-06-23
-986880;2099653;217921;Entrada da Serrota;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade do empreendimento acompanhado de ofício comprovando a comunicação ao respectivo Poder Legislativo;24/12/2026;;;;
+986880;2099653;217921;Entrada da Serrota;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade do empreendimento acompanhado de ofício comprovando a comunicação ao respectivo Poder Legislativo;30/04/2027;;;;
 979729;2099666;187848;Urbanização e Modernização da Orla Fluvial em Coru;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;29/09/2028;;;;
 976483;2099704;217194;Reabilitação de áreas urbanas no município de Massapê/CE;Normal;;;30/10/2026;;;
 976629;2099737;186547;Pavimentacao  em Pinheiral;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e PLANO DE SUSTENTABILIDADE;07/08/2028;;;;
@@ -54813,7 +54814,7 @@
 979284;2107035;227066;Construção da Creche tipo 2/FNDE;Normal;;;27/07/2026;;;
 979244;2107036;207664;Unidade de Educação Infantil – Creche Tipo II – Município de Aveiro/PA;Normal;;;28/05/2026;;;
 977952;2107042;222721;Construção de Creche no Município de Tabira- PE – FNDE – Creche Tipo 2;Normal;;;09/06/2026;;;
-979182;2107048;192259;Creche;Normal;;;29/05/2026;;;
+979182;2107048;192259;Creche;Normal;;;29/05/2026;38894;Emitida;2026-12-08
 979306;2107049;215170;CRECHE VILA PALMIRA;Normal;;;25/02/2026;37257;Emitida;2026-10-26
 979273;2107063;208869;Construção de Creche no Município de Taperoá - PB – FNDE – Creche Tipo 2;Normal;;;23/06/2026;;;
 ;2107064;188184;ESTRADAS VICINAIS PRONER;;;;;;;
@@ -54877,7 +54878,7 @@
 977959;2107607;219908;CRECHE DE EDUCAÇÃO INFANTIL TIPO 2 - TIMORANTE;Normal;;;21/05/2026;37139;Emitida;2026-10-26
 991606;2107623;215782;Pavimentação de Vias Rurais no Município de Fernando Falcão/MA;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;31/12/2028;;;;
 986063;2107630;202551;Construção da Creche Escola de Educação Infantil;Normal;;;;31621;Emitida;2026-06-01
-979411;2107634;214312;Construção de Creche;Normal;;;25/05/2026;;Não Emitida;
+979411;2107634;214312;Construção de Creche;Normal;;;25/05/2026;38878;Emitida;2026-12-08
 977948;2107635;200935;Creche de Educação Infantil Cidade Jardim;Normal;;;28/05/2026;;;
 978056;2107639;204522;CONSTRUÇÃO DE UMA CRECHE PRÉ-ESCOLA TIPO 2 NO MUNICÍPIO DE PRIMEIRA CRUZ-MA;Normal;;;11/02/2026;;Não Emitida;
 979416;2107644;190650;CRECHE TIPO 2;Normal;;;28/05/2026;36428;Emitida;2026-07-03
@@ -55285,7 +55286,7 @@
 996071;2112092;194378;Construção de UH de Wenceslau Braz-MG;Normal;;;;;;
 ;2112094;202380;LOTEAMENTO CÂNDIDO;;;;;;;
 ;2112095;211994;Provisão de unidades habitacionais no âmbito do Programa Minha Casa, Minha Vida – FNHIS Sub 50, no município de Jari/RS;;;;;;;
-983471;2112096;192749;Programa MCMV - 20UH em Barão do Triunfo/RS;Normal;;;;;;
+983471;2112096;192749;Programa MCMV - 20UH em Barão do Triunfo/RS;Normal;;;;;Não Emitida;
 ;2112097;206829;20 Unidades Habitacinais (Bom Jardim);;;;;;;
 995716;2112098;189841;Construção de Unidades Habitacionais.;Normal;;;;;;
 983519;2112099;194289;Construção  de unidades habitacionais para no Muni;Normal;;;;32653;Emitida;2026-06-17
@@ -55483,7 +55484,7 @@
 989876;2112431;202742;Construção de Unidades Habitacionais de Interesse;Normal;;;;30927;Emitida;2026-05-19
 995946;2112433;199422;CONSTRUÇÃO DE 20 UNIDADES HABITACIONAIS URBANAS;Normal;;;;;;
 979417;2112435;198808;CRECHE TIPO 2;Normal;;;14/07/2026;;;
-992386;2112436;201313;CONSTRUÇÃO DE UNIDADES HABITACIONAIS.;Normal;;;;38817;Emitida;2026-12-04
+992386;2112436;201313;CONSTRUÇÃO DE UNIDADES HABITACIONAIS.;Normal;;;;;Não Emitida;
 996950;2112439;207248;Construção 20 Unidades Habitacionais;Normal;;;;;;
 995943;2112441;190496;CONSTRUÇÃO DE UNIDADES HABITACIONAIS;Normal;;;;35710;Emitida;2026-07-03
 979213;2112446;211854;CONSTRUÇÃO DE CRECHE PRE ESCOLA;Normal;;;11/05/2026;38328;Emitida;2026-11-19
@@ -55526,7 +55527,7 @@
 ;2112516;192272;MINHA CASA MINHA VIDA;;;;;;;
 ;2112517;210990;construção de 40 unidades habitacionais;;;;;;;
 979383;2112519;221573;Tarumã;Normal;;;24/07/2026;;;
-996055;2112520;202367;Unidades Habitacionais Minha Casa Minha Vida - MCMV - Vargem Bonita;Normal;;;;;Não Emitida;
+996055;2112520;202367;Unidades Habitacionais Minha Casa Minha Vida - MCMV - Vargem Bonita;Normal;;;;38867;Emitida;2026-12-08
 990463;2112522;194577;PROVISÃO DE UNIDADES HABITACIONAIS NO MUNICÍPIO;Normal;;;;;;
 995783;2112523;191302;Construção de unidades habitacionais;Normal;;;;;;
 ;2112524;193579;Construção de 20 unidades habitacionais;;;;;;;
@@ -55579,7 +55580,7 @@
 ;2112593;216073;20 UNIDADES HABITACIONAIS - MCMV;;;;;;;
 996241;2112594;197890;UNID HABITACIONAIS - MCMV - NOVOPAC 2025;Normal;;;;;;
 996245;2112596;196512;CASAS MCMV - NOVOPAC2025;Normal;;;;;;
-992406;2112597;198796;Unidades Habitacionais - MCMV - NovoPAC2025;Normal;;;;;Não Emitida;
+992406;2112597;198796;Unidades Habitacionais - MCMV - NovoPAC2025;Normal;;;;38883;Emitida;2026-12-08
 ;2112598;198795;Unidades habitacionais - MCMV - Gulandi;;;;;;;
 996167;2112599;207546;Provisão de Moradias Habitacionais em Ribeirão Corrente/SP;Normal;;;;35562;Emitida;2026-07-03
 979408;2112601;216009;Construção de Creche de Educação Infantil, Carinhanha/BA, FNDE, Creche Tipo 2;Normal;;;21/07/2026;;;
@@ -55638,7 +55639,7 @@
 983496;2112689;194956;Minha Casa, Minha Vida NT;Normal;;;;29148;Emitida;2026-03-30
 ;2112693;190139;Projeto Via 14;;;;;;;
 ;2112695;208494;Provisão de unidades habitacionais no Município de Baía Formosa/RN.;;;;;;;
-992253;2112696;195433;Provisão de unidades habitacionais em área urbanas;Normal;;;;;;
+992253;2112696;195433;Provisão de unidades habitacionais em área urbanas;Normal;;;;;Não Emitida;
 987632;2112700;191764;Provisão de Unidades Habitacionais;Normal;;;;;;
 996193;2112701;196833;PROJETO ENGENHARIA;Normal;;;;;;
 987408;2112704;191322;Provisão de unidades habitacionais;Normal;;;;35605;Emitida;2026-07-03
@@ -55820,14 +55821,14 @@
 987199;2113125;194601;Provisão de unidades habitacionais em área urbana;Normal;;;;35665;Emitida;2026-07-03
 996184;2113126;215679;Provisão de Unidades Habitacionais no Município de Sirinhaém-PE.;Normal;;;;;;
 987288;2113127;193405;CONSTRUÇÃO DE UNIDADES HABITACIONAIS NO MUNICÍPIO;Normal;;;;;Não Emitida;
-994330;2113129;213332;Construção de Unidades Habitacionais MCMV, no Município de Lagoa Salgada/RN;Normal;;;;;Não Emitida;
+994330;2113129;213332;Construção de Unidades Habitacionais MCMV, no Município de Lagoa Salgada/RN;Normal;;;;38885;Emitida;2026-12-08
 ;2113131;191954;CONSTRUÇÃO DE UNIDADES HABITACIONAIS - MCMV;;;;;;;
 987327;2113133;193828;Minha Casa, Minha Vida - MCMV FNHIS Sub 50;Normal;;;;;Não Emitida;
 986966;2113139;193079;Minha Casa Minha Vida;Normal;;;30/01/2026;34474;Emitida;2026-07-01
 ;2113140;192509;casas minha vida;;;;;;;
 989867;2113142;195151;Bairro Doutor Luiz Gonzaga;Normal;;;;35617;Emitida;2026-07-03
 ;2113143;193622;CONSTRUÇÃO DE 20 UNID MCMV FHNIS NOVO PAC 2025;;;;;;;
-996029;2113148;191547;Construção de unidades habitacionais MCMV FNHIS;Normal;;;;;Não Emitida;
+996029;2113148;191547;Construção de unidades habitacionais MCMV FNHIS;Normal;;;;38890;Emitida;2026-12-08
 ;2113151;190257;Acolhimento, moradia digna e pertencimento.;;;;;;;
 987090;2113152;193078;Minha Casa Minha Vida;Normal;;;;34451;Emitida;2026-07-01
 ;2113155;207405;Construção de unidades  habitacionais no âmbito do Programa Minha Casa Minha Vida;;;;;;;
@@ -55967,7 +55968,7 @@
 987230;2113622;197869;Minha Casa, Minha Vida - MCMV FNHIS Sub 50;Normal;;;;;Não Emitida;
 979470;2113633;205674;creche;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;28/07/2026;;;;
 990439;2113641;199104;PROVISÃO HABITACIONAL NO MUNICIPIO DE BOA VISTA DO;Normal;;;;;;
-996242;2113644;210709;Provisão habitacional no Município de Luís Gomes-RN;Normal;;;;;;
+996242;2113644;210709;Provisão habitacional no Município de Luís Gomes-RN;Normal;;;;38871;Emitida;2026-12-08
 987347;2113650;198958;Provisão de unidades habitacionais - FNHIS;Normal;;;;30724;Emitida;2026-05-13
 996126;2113657;194390;Conjunto Habitacional Bela Vista;Normal;;;;;Não Emitida;
 995563;2113661;212112;PROVISÃO HABITACIONAL NO MUNICÍPIO DE MURICI/AL;Normal;;;;;;
@@ -56052,7 +56053,7 @@
 986807;2114050;194192;Provisão de Unidades Habitacionais no Município de;Normal;;;;32833;Emitida;2026-06-18
 987367;2114056;191385;CONSTRUÇÃO DE UNIDADES HABITACIONAIS;Normal;;;;28618;Emitida;2026-03-17
 983401;2114057;194504;Construção de Unidade Habitacionais;Normal;;;;30151;Emitida;2026-04-28
-996069;2114058;214986;RESIDENCIAL DONA SEBASTIANA ALVES II;Normal;;;;36983;Emitida;2026-10-26
+996069;2114058;214986;RESIDENCIAL DONA SEBASTIANA ALVES II;Normal;;;;38876;Emitida;2026-12-08
 ;2114059;193517;MCMV 20 CASAS 2025;;;;;;;
 986938;2114060;192507;CONSTRUÇÃO DE UNIDADES HABITACIONAIS, NOVO PAC;Normal;;;;;Não Emitida;
 992280;2114062;194604;CONSTRUÇÃO DE 20 UNIDADES HABITACIONAIS;Normal;;;;;;
@@ -56469,7 +56470,7 @@
 995549;2114858;206234;CONSTRUÇÃO DE 20 UNIDADES HABITACIONAIS;Normal;;;;;Não Emitida;
 ;2114859;215493;CONSTRUÇÃO DE 40 UNIDADES HABITACIONAIS NO MUNICÍPIO DE VÁRZEA ALEGRE - CE;;;;;;;
 996243;2114861;207853;Provisão habitacional no Município de Major Sales/RN;Normal;;;;;Não Emitida;
-992434;2114863;196152;Construção de 20 unidades habitacionais MCMV FNHIS;Normal;;;;;Não Emitida;
+992434;2114863;196152;Construção de 20 unidades habitacionais MCMV FNHIS;Normal;;;;38888;Emitida;2026-12-08
 987061;2114866;192621;Construção de unidades habitacionais;Normal;;;;34520;Emitida;2026-07-01
 981521;2114868;225626;Contenção da boa fé;Normal;;;02/07/2026;;;
 ;2114872;197423;MINHA CASA MINHA VIDA;;;;;;;
@@ -56526,7 +56527,7 @@
 987044;2115054;192980;Construção de Unidades Habitacional;Normal;;;;33779;Emitida;2026-06-26
 992628;2115059;207464;Provisão habitacional no município de Canto do Buriti – PI.;Normal;;;;;;
 992312;2115063;199949;Construção de Unidades Habitacionais;Normal;;;;35287;Emitida;2026-07-03
-992275;2115064;196688;CONSTRUÇÃO DE UNIDADES HABITACIONAIS;Normal;;;;;Não Emitida;
+992275;2115064;196688;CONSTRUÇÃO DE UNIDADES HABITACIONAIS;Normal;;;;38897;Emitida;2026-12-08
 987016;2115067;193276;CONSTRUÇÃO E IMPLANTAÇÃO DE 40 (QUARENTA ) UNIDADE;Normal;;;;35542;Emitida;2026-07-03
 ;2115071;207443;PROVISÃO DE UNIDADES HABITACIONAIS - MCMV FNHIS SUB 50, NO MUNICÍPIO DE TOUROS - RN.;;;;;;;
 987123;2115074;193203;CONSTRUÇÃO DE HABITAÇÃO DE INTERESSE SOCIAL - HIS;Normal;;;;31055;Emitida;2026-05-21
@@ -56604,7 +56605,7 @@
 984384;2115250;218092;Implantação de infraestrutura esportiva;Normal;;;18/03/2026;37172;Emitida;2026-10-26
 992020;2115256;190374;20 Unidades habitacionais;Normal;;;;;;
 981021;2115257;200680;PAVIMENTAÇÃO ASFÁLTICA EM C.B.U.Q.;Normal;;;31/10/2025;27730;Emitida;2026-02-23
-992595;2115260;200848;Construção de 20 un habitacionais programa FNHI-50;Normal;;;;38631;Emitida;2026-12-01
+992595;2115260;200848;Construção de 20 un habitacionais programa FNHI-50;Normal;;;;;Não Emitida;
 996003;2115262;203139;CONSTRUÇÃO 20 CASAS HABITACIONAIS;Normal;;;;;Não Emitida;
 994341;2115270;209073;Provisão de unidades habitacionais no Município de Umarizal/RN.;Normal;;;;;;
 983493;2115274;194860;Construção de Unidades Habitacionais;Normal;;;;31758;Emitida;2026-06-03
@@ -56631,7 +56632,7 @@
 987304;2115323;201277;CONSTRUÇÃO DE UNIDADES HABITACIONAIS NO MUNICÍPIO;Normal;;;;38090;Emitida;2026-11-13
 ;2115324;196093;CASAS MCMV SUB50;;;;;;;
 996162;2115325;190637;MINHA CASA MINHA VIDA;Normal;;;;;Não Emitida;
-998128;2115328;192157;Casas Populares -  MCMV 2025;Normal;;;;;;
+998128;2115328;192157;Casas Populares -  MCMV 2025;Normal;;;;;Não Emitida;
 980925;2115329;224650;Reforma do Ginásio Sol Nascente;Normal;;;08/05/2026;;Não Emitida;
 992398;2115332;203470;MCMV FNHIS SUB 20 - Dirceu Arcoverde;Normal;;;;38854;Emitida;2026-12-07
 995632;2115333;191902;Construção de 20 Unidades Habitacionais;Normal;;;;38662;Emitida;2026-12-01
@@ -56780,7 +56781,7 @@
 992002;2115684;194943;IMPLANTAÇÃO DE UINIDADES HABITACIONAIS -  SUB 50.;Normal;;;;37706;Emitida;2026-11-04
 987316;2115691;194471;CONSTRUÇÃO DE UNIDADES HABITACIONAIS NO MUNICÍPIO;Normal;;;;;;
 ;2115699;193251;Sub-50 isoladas Conde 2025;;;;;;;
-996100;2115700;196650;Construção de 20 unidades habitacionais;Normal;;;;38652;Emitida;2026-12-01
+996100;2115700;196650;Construção de 20 unidades habitacionais;Normal;;;;;Não Emitida;
 983411;2115706;194457;Loteamento Alvorada e Jardim Brasília FNHIS Sub 50;Normal;;;;34764;Emitida;2026-07-02
 ;2115709;198613;Construção de unidades Habitacionais no município;;;;;;;
 ;2115713;193457;CONSTRUÇÃO DE CASA TÉRREA ACESSIVEL, 2 QUARTOS;;;;;;;
@@ -56977,7 +56978,7 @@
 987279;2116355;197239;Construção de 20 UH em Lafaiete Coutinho/BA;Normal;;;;35327;Emitida;2026-07-03
 ;2116356;218329;CONSTRUÇÃO DE UNIDADES HABITACIONAIS;;;;;;;
 986075;2116357;221820;Construção da Creche de Educação Infantil Santa Úrsula;Normal;;;26/06/2026;;;
-986962;2116358;191812;PRODUÇÃO DE UNIDADES HABITACIONAIS EM TAMBORIL.;Normal;;;;38632;Emitida;2026-12-01
+986962;2116358;191812;PRODUÇÃO DE UNIDADES HABITACIONAIS EM TAMBORIL.;Normal;;;;;Não Emitida;
 998112;2116362;195611;CONSTRUÇÃO DE UNIDADES HABITACIONAIS;Normal;;;;;;
 978478;2116365;218082;PAVIMENTAÇÃO DE ESTRADA RURAL - BAIRRO BELOTO;Normal;;;06/10/2026;;;
 ;2116368;197338;Provisão habitacional no município de Ivôlandia-Go;;;;;;;
@@ -57158,7 +57159,7 @@
 983792;2116928;207541;REFORMA DA PRAÇA NOVINA DE SOUZA RAMOS;;;;;;;
 978217;2116930;209309;Recapeamento em Estradas Vicinais no Município de Cachoeira do Piriá - PA;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;17/12/2028;;;;
 992620;2116938;207303;Construção de unidades habitacionais no município de Lagoa dos Gatos/PE;Normal;;;;;Não Emitida;
-994331;2116940;207871;Conjunto casa nova;Normal;;;;38017;Emitida;2026-11-11
+994331;2116940;207871;Conjunto casa nova;Normal;;;;38875;Emitida;2026-12-08
 978952;2116941;205164;Construção no Recinto de Exposições no município de Mendonça - Fase I;Normal;;;17/12/2025;31607;Emitida;2026-06-01
 ;2116948;219691;Provisão de Unidades Habitacionais no município de Pilões/PB;;;;;;;
 984655;2116949;226769;Construção de Praça Pública no Município de Baraúna/PB.;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;31/05/2027;;;;
@@ -57240,7 +57241,7 @@
 ;2117210;217651;PROVISÃO DE UNIDADES HABITACIONAIS PELO PROGRAMA MCMV - FINHIS Sub 50.;;;;;;;
 987105;2117211;191164;PRODUÇÃO DE UNIDADES HABITACIONAIS NO MUNICÍPIO;Normal;;;;35454;Emitida;2026-07-03
 978612;2117212;201875;Pavimentação de Estradas Vicinais;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;27/11/2028;;;;
-993131;2117218;192332;CONSTRUÇÃO DE 20 (VINTE) UNIDADES HABITACIONAIS;Normal;;;;;Não Emitida;
+993131;2117218;192332;CONSTRUÇÃO DE 20 (VINTE) UNIDADES HABITACIONAIS;Normal;;;;38893;Emitida;2026-12-08
 995582;2117220;199760;CONTRUÇÃO DE 20 CASAS MCMV;Normal;;;;;Não Emitida;
 989783;2117221;222251;Reforma e Revitalização da Praça da Criança no Município de América Dourada/BA.;Normal;;;20/04/2026;;;
 987011;2117223;197437;CONTRUÇÃO DE 20 CASAS MCMV;Normal;;;;32296;Emitida;2026-06-12
@@ -57415,12 +57416,12 @@
 983330;2117784;239585;Construção de infraestrutura no balneário comunitário no município de Atalaia do Norte/AM.;Sob Liminar Judicial e Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;30/09/2028;;;;
 987343;2117785;193150;Jardim Colônia;Normal;;;;31274;Emitida;2026-05-26
 983118;2117787;224386;CEU da Cultura, no município de Igarapé/MG;Normal;;;30/09/2026;;;
-992426;2117790;195384;Construção de 20 Unidades Habitacionais;Normal;;;;38808;Emitida;2026-12-04
+992426;2117790;195384;Construção de 20 Unidades Habitacionais;Normal;;;;;Não Emitida;
 978253;2117795;229122;Pavimentação Asfáltica;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;18/11/2028;;;;
 985270;2117796;239909;Passeio orla do Canto do Forte e Boqueirão;Normal;;;26/10/2026;;;
 978299;2117807;216381;PAVIMENTAÇÃO DE ESTRADAS VICINAIS NO MUNICIPIO DE INCONFIDENTES - MG;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;18/11/2028;;;;
 995626;2117811;193404;MCMV Sub 50;Normal;;;;;Não Emitida;
-998126;2117821;202318;MCMV - Construção de 20 UH;Normal;;;;;Não Emitida;
+998126;2117821;202318;MCMV - Construção de 20 UH;Normal;;;;38909;Emitida;2026-12-08
 988408;2117826;200138;Pavimentação da Av. Independência em Tamoios;;;;;;;
 ;2117851;215523;IMPLANTAÇÃO DE UINIDADES HABITACIONAIS -  SUB 50.;;;;;;;
 ;2117852;193618;CONSTRUÇÃO DE 20 UNID MCMV FHNIS NOVO PAC 2025;;;;;;;
@@ -57605,7 +57606,7 @@
 986558;2118689;242541;REFORMA DE PRAÇAS PÚBLICAS;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;30/12/2027;;;;
 978214;2118690;205680;Pavimentação de Estrada Vicinal, zona rural do Município de Beruri/AM;;;;;;;
 983079;2118703;214915;Cobertura e iluminação de quadra do Monte Castelo;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Termo de Referência;28/08/2027;;;;
-987005;2118706;191998;Residência Lagoa Mar I;Normal;;;;38592;Emitida;2026-11-29
+987005;2118706;191998;Residência Lagoa Mar I;Normal;;;;;Não Emitida;
 984891;2118710;235314;Readequação no Terminal Rodoviário 8 de Julho;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;16/06/2027;;;;
 978615;2118713;207697;Construção de passagens molhadas;Normal;;;19/06/2026;;;
 978202;2118729;224055;Construção de Areninha Society com Grama Sintética, no Município de São Benedito do Rio Preto/MA.;Normal;;;01/05/2026;;;
@@ -57658,7 +57659,7 @@
 983772;2118891;207631;Revitalização do Teatro Metrópole no município de Taubaté/SP.;Normal;;;01/06/2026;;Não Emitida;
 990533;2118892;194800;UNIDADES HABITACIONAIS 2025;Normal;;;;;Não Emitida;
 991887;2118894;201474;MCMV FNHIS Sub 50- Ulianópolis-PA;Normal;;;;33428;Emitida;2026-06-24
-992290;2118917;198238;Provisão habitacional no Município de PEDRA BONITA;Normal;;;;;Não Emitida;
+992290;2118917;198238;Provisão habitacional no Município de PEDRA BONITA;Normal;;;;38900;Emitida;2026-12-08
 981724;2118920;235556;Adequação/ Revitalização Praça Pública localizada na rua Alaýde de Souza Costa.;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;28/05/2027;;;;
 987244;2118926;195621;Construção de 20 Unidades Habitacionais;Normal;;;;35332;Emitida;2026-07-03
 ;2118928;203939;Construção de 20 UH´S em Lagoa de Velhos/RN;;;;;;;
@@ -57967,7 +57968,7 @@
 986930;2120398;201485;Provisão de Unidades Habitacionais no Município de;Normal;;;;;;
 995574;2120403;216089;PROVISÃO HABITACIONAL NO MUNICÍPIO DE CODAJÁS/AM;Normal;;;;;;
 981945;2120406;208517;Pavimentação em paralelepípedo no município de Marcionílio Souza - BA.;Normal;;;29/01/2026;33059;Emitida;2026-06-20
-980740;2120410;233611;Construção do Centro de Eventos - Ibiapina;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;30/12/2026;;;;
+980740;2120410;233611;Construção do Centro de Eventos - Ibiapina;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;31/03/2027;;;;
 988450;2120411;227440;Pavimentação Asfáltica;Normal;;;15/06/2026;;;
 996966;2120414;196631;MCMV FHNIS Sub 50 - 20 UNIDADES FIGUEIRÃO;Normal;;;;;Não Emitida;
 989600;2120419;233880;ecuperação da estrada de acesso à orla do Rio Jatapu, município de Caroebe/RR;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;13/12/2028;;;;
@@ -57988,7 +57989,7 @@
 980546;2120498;208339;Pavimentação Asfáltica em Ruas e Avenidas do Município de Água Azul do Norte;Normal;;;27/07/2026;38551;Emitida;2026-11-27
 995578;2120502;198760;Provisão de Unidades Habitacionais;Normal;;;;;Não Emitida;
 984107;2120504;219958;Pavimentação Rua Franscisco Goeten;Normal;;;22/04/2026;;Não Emitida;
-987275;2120507;201234;PROVISÃO DE UNIDADES HABITACIONAIS;Normal;;;;;Não Emitida;
+987275;2120507;201234;PROVISÃO DE UNIDADES HABITACIONAIS;Normal;;;;38882;Emitida;2026-12-08
 986939;2120508;198754;Provisão de Unidades Habitacionais;Normal;;;;32622;Emitida;2026-06-16
 987294;2120510;194783;Construção de 20 Unidades Habitacionais - MCMV SUB;Normal;;;;;Não Emitida;
 ;2120511;203606;PROVISÃO HABITACIONAL;;;;;;;
@@ -58134,6 +58135,7 @@
 978399;2121043;204547;Execução de Obras e Serviços de Engenharia para Estradas Vicinais no município de Assunção do Piauí - PI.;Normal;;;27/07/2026;;;
 982762;2121044;222700;POLIESPORTIVO NO BAIRRO RIO AMÉRICA - ETAPA III;Normal;;;20/04/2026;38037;Emitida;2026-11-12
 984926;2121045;218833;REVITALIZAÇÃO DA PRAÇA LOMANTO JÚNIOR, NO MUNICÍPIO DE CRAVOLÂNDIA/BA;Normal;;;08/04/2026;35865;Emitida;2026-07-03
+988531;2121050;243842;CONSTRUÇÃO DE UM PÓRTICO NO BAIRRO VILA SÃO JOSÉ - SIDERÓPOLIS/SC;Cláusula Suspensiva;Projeto de Engenharia;23/12/2028;;;;
 992568;2121052;213917;Provisão Habitacional No Município de Nova Olinda do Norte-AM;Normal;;;;;;
 980587;2121060;195735;PAVIMENTAÇÃO  EM DIVERSAS RUAS KM43 IGREJA REDONDA;Normal;;;16/12/2025;;;
 979849;2121062;205052;Execução de obras e serviços de engenharia em estradas vicinais;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;10/06/2027;;;;
@@ -58220,12 +58222,13 @@
 983877;2121282;217432;Implantação de recapeamento asfáltico de vias urbanas;Normal;;;03/03/2026;36667;Emitida;2026-10-26
 995699;2121285;197510;Produção de unidades habitacionais;Normal;;;;36010;Emitida;2026-07-03
 978405;2121286;198575;RECUPERAÇÃO DE ESTRADAS VICINAIS NO MUNICÍPIO DE P;Normal;;;13/05/2026;;;
-985786;2121287;220756;Construção de Centro de Atendimento ao Turista (CAT) e readequação da entrada da Vila de Jericoacoara no município de Jijoca de Jericoacoara/CE.;Normal;;;13/05/2026;;Não Emitida;
+985786;2121287;220756;Construção de Centro de Atendimento ao Turista (CAT) e readequação da entrada da Vila de Jericoacoara no município de Jijoca de Jericoacoara/CE.;Normal;;;13/05/2026;38872;Emitida;2026-12-08
+985786;2121287;220756;Construção de Centro de Atendimento ao Turista (CAT) e readequação da entrada da Vila de Jericoacoara no município de Jijoca de Jericoacoara/CE.;Normal;;;13/05/2026;38873;Emitida;2026-12-08
 979601;2121290;205915;PAV. DE RUAS NA ZONA RURAL DO MUNICÍPIO DE LAPÃO;Normal;;;18/12/2025;;Não Emitida;
 984922;2121294;234574;REFORMA E REVITALIZAÇÃO DA PRAÇA DA LARANJA;Normal;;;09/09/2026;;;
 993318;2121304;192017;CONSTRUÇÃO DE 20 UNIDADES HABITACIONAIS - MCMV FNH;Normal;;;;;;
 983300;2121308;205332;PAVIMENTACAO EM CONCRETO DE PASSEIOS PUBLICOS;Normal;;;02/02/2026;29306;Emitida;2026-04-01
-988974;2121316;212313;PAVIMENTAÇÃO DE ACESSO A ORLA RIO TOCANTINS;Normal;;;17/01/2026;;Não Emitida;
+988974;2121316;212313;PAVIMENTAÇÃO DE ACESSO A ORLA RIO TOCANTINS;Normal;;;17/01/2026;38868;Emitida;2026-12-08
 980323;2121318;199987;CONSTRUÇÃO DE PONTE SOBRE CÓRREGO GROTA BARREIRO;;;;;;;
 980319;2121320;200201;Construção da Feira Municipal.;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;08/12/2028;;;;
 ;2121323;192021;Pavimentação pontos críticos estradas vicinais;;;;;;;
@@ -58309,7 +58312,7 @@
 993468;2121626;214224;CASAS POPULARES;Normal;;;;;;
 988724;2121627;201515;Revitalização do Parque Urbano Mário Casanova no m;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e PLANO DE SUSTENTABILIDADE;19/06/2027;;;;
 980563;2121635;200842;OBRAS DE RECAPEAMENTO DE VIAS URBANAS;Normal;;;;;;
-993298;2121642;198551;Programa Moradia Digna – Apoio à Provisão Habitacional de Interesse Social;Normal;;;;;Não Emitida;
+993298;2121642;198551;Programa Moradia Digna – Apoio à Provisão Habitacional de Interesse Social;Normal;;;;38881;Emitida;2026-12-08
 978590;2121644;212549;Execução de obras e serviços de engenharia em estradas vicinais no Município de Pedro Laurentino - PI;Cláusula Suspensiva;"Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Declaração sobre a sustentabilidade do objeto;";01/06/2027;;;;
 981688;2121645;202625;MPLANTAÇÃO DE BUEIROS CELULAR DE CONCRETO, ADUELAS;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;28/11/2028;;;;
 7AAACU;2121647;195267;MINHA CASA MINHA VIDA SUB-50 MÃE DO RIO;Normal;;;;;;
@@ -58523,7 +58526,7 @@
 989113;2122306;231914;Melhorias Sanitárias Domiciliares na área rural;Normal;;;07/07/2026;;;
 980325;2122307;212876;Pavimentação em Áreas Rurais do Município de Umari - Ceará;Normal;;;18/05/2026;37560;Emitida;2026-10-29
 ;2122309;192205;PAVIMENTAÇÃO DE ESTRADAS VICINAIS EM MARIANA/MG;;;;;;;
-987092;2122317;193307;CONSTRUÇÃO DE UH;Normal;;;;;Não Emitida;
+987092;2122317;193307;CONSTRUÇÃO DE UH;Normal;;;;38910;Emitida;2026-12-08
 978628;2122320;194578;Construção de Ponte em Estrada Vicinal no municipi;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;17/12/2028;;;;
 981991;2122324;199149;Urbanização da Orla da Praia do Centro;Normal;;;15/05/2026;38701;Emitida;2026-12-02
 981991;2122324;199149;Urbanização da Orla da Praia do Centro;Normal;;;15/05/2026;38702;Emitida;2026-12-02
@@ -58635,7 +58638,7 @@
 993469;2122727;218231;FNHIS CUMBE/SE;Normal;;;;;;
 ;2122730;219427;CONSTRUÇÃO DE 20 UNIDADES HABITACIONAIS DO PROGRAMA MINHA CASA MINHA VIDA, FHNIS SUB 50;;;;;;;
 978953;2122732;239368;Ampliação da Infraestrutura Turística do Parque Caiçara no Município de Piraí/RJ;Normal;;;23/10/2026;;;
-996145;2122736;194562;CONSTRUÇÃO DE UNIDADES HABITACIONAIS;Normal;;;;;Não Emitida;
+996145;2122736;194562;CONSTRUÇÃO DE UNIDADES HABITACIONAIS;Normal;;;;38889;Emitida;2026-12-08
 ;2122739;218441;Construção de Unidades Habitacionais;;;;;;;
 984249;2122743;234426;Contratação De Empresa Especializada Para Implantação da Feira de Comercialização de Produtos associados ao turismo, Convênio 984249/2025, Visando Atender As Necessidades Da Secretaria Municipal De Transporte, Urbanização E Obras Públicas - SMTUOP;Normal;;;31/07/2026;38655;Emitida;2026-12-01
 985702;2122748;216117;1ª Etapa Construção Rua Coberta;Normal;;;17/03/2026;31655;Emitida;2026-06-02
@@ -58833,7 +58836,7 @@
 996168;2123502;204133;MCMV - FNHIS Sub 50 - RGS;Normal;;;;;;
 979525;2123504;209994;Execução de obras e serviços de engenharia em estradas vicinais;Cláusula Suspensiva;"Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Declaração sobre a sustentabilidade do objeto;";02/05/2027;;;;
 983521;2123516;193025;Construção de Unidades Habitacionais FNHIS;Normal;;;;30633;Emitida;2026-05-12
-996007;2123524;208776;Construção de 20 unidades habitacionais;Normal;;;;;Não Emitida;
+996007;2123524;208776;Construção de 20 unidades habitacionais;Normal;;;;38874;Emitida;2026-12-08
 992366;2123530;205167;Construção de Casas Populares;Normal;;;;;;
 981955;2123534;218160;PAVIMENTAÇÃO ASFÁLTICA, DRENAGEM, SINALIZAÇÃO VIÁRIA E CALÇADAS DENOMINADO CORREDOR PÚBLICO URBANO DE SIDROLÂNDIA/MS;Normal;;;11/06/2026;;;
 980342;2123542;226000;Pavimentação de estradas vicinais do município de Santa Cruz/RN.;Normal;;;23/10/2026;;;
@@ -59032,7 +59035,7 @@
 ;2124423;192648;PAVIMENTAÇÃO RUAS FORTUNATO GADOTTI E JOSE R. S.;;;;;;;
 990723;2124431;213207;Casa do Turismo;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;30/06/2027;;;;
 980032;2124441;211018;Recuperação de Estradas Vicinais trecho pov. Lagoa Redonda a pov. Boa Hora;Normal;;;01/09/2026;;;
-987723;2124442;212179;Área de Lazer;Normal;;;08/04/2026;;Não Emitida;
+987723;2124442;212179;Área de Lazer;Normal;;;08/04/2026;38902;Emitida;2026-12-08
 982622;2124446;224120;Construção de vestiários no Campo Society Sintético Municipal;Normal;;;03/07/2026;36864;Emitida;2026-10-26
 986249;2124448;228655;URBANIZAÇÃO DA ORLA DA PRAIA DO SEGREDO NO MUNICIPIO DE LAJEADO TO;Normal;;;11/06/2026;37869;Emitida;2026-11-06
 979602;2124449;204056;Pavimentção em Estradas Vicinais Juvenília;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;15/12/2028;;;;
@@ -59129,7 +59132,7 @@
 ;2124813;199112;Construção de 20 unidades habitacionais;;;;;;;
 979659;2124814;228371;QUADRAS CONCEIÇÃO-LAGOINHA;Normal;;;17/07/2026;38824;Emitida;2026-12-04
 983026;2124818;219953;CONSTRUÇÃO DE QUADRA DE AREIA NA PRAÇA SÃO SEBASTIÃO E CAMPO SOCIETY NO CLUBE MUNICIPAL;Normal;;;24/03/2026;34121;Emitida;2026-06-30
-996009;2124821;206024;Provisão habitacional no município de Catuti-MG;Normal;;;;;Não Emitida;
+996009;2124821;206024;Provisão habitacional no município de Catuti-MG;Normal;;;;38886;Emitida;2026-12-08
 ;2124829;193858;MELHORIA HABITACIONAL;;;;;;;
 981519;2124835;203599;PAVIMENTAÇÃO DE VIAS URBANAS NO MUNICÍPIO DE LAPÃO;Normal;;;18/11/2025;28678;Emitida;2026-03-17
 ;2124839;193914;MELHORIAS SANITÁRIAS DOMICILIARES/MSD;;;;;;;
@@ -59508,7 +59511,7 @@
 981513;2127127;207909;PAVIMENTAÇÃO DA RUA LAGOA VERMELHA;Normal;;;19/12/2025;31962;Emitida;2026-06-09
 981958;2127138;201422;CONSTRUÇÃO DE CALÇADAS NO PERÍMETRO URBANO;Normal;;;27/08/2026;;;
 983112;2127141;235948;CEU DA CULTURA DE CONCÓRDIA;Normal;;;19/11/2026;;;
-980847;2127151;206765;Pavimentação de Vias Rurais no Município de Água Doce do Maranhão/MA;Normal;;;10/02/2026;;Não Emitida;
+980847;2127151;206765;Pavimentação de Vias Rurais no Município de Água Doce do Maranhão/MA;Normal;;;10/02/2026;38903;Emitida;2026-12-08
 992969;2127152;213306;MINHA CASA, MINHA VIDA –  CAMPINA VERDE;Normal;;;;36574;Emitida;2026-07-03
 979851;2127156;199600;CALÇAMENTO EM PARALELEPÍPEDO NO POVOADO UMBUZEIRO;Cláusula Suspensiva;"Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e IV - Declaração sobre a sustentabilidade do objeto;";25/05/2027;;;;
 ;2127161;214415;MINHA CASA MINHA VIDA FNHIS TRACUATEUA;;;;;;;
@@ -59533,6 +59536,7 @@
 990531;2127283;193340;CONSTRUÇÃO DE 20 (vinte) UNIDADES HABITACIONAIS MC;Normal;;;;35597;Emitida;2026-07-03
 ;2127294;193371;ESTAÇÃO DE TRATAMENTO DE ESGOTO BIOLÓGICO;;;;;;;
 979489;2127300;212692;Execução de Obras e Serviços de Engenharia para Estradas Vicinais;Normal;;;19/06/2026;;;
+7AAKFK;2127301;243827;Construção de MSD no Municipio de Jeremoabo;;;;;;;
 984661;2127302;214584;Melhorias Sanitárias Domiciliares PM Ibiquera;Normal;;;26/03/2026;38804;Emitida;2026-12-04
 980204;2127303;238022;Reforma do Estádio JK;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;22/04/2027;;;;
 992103;2127304;229012;Implantação de melhorias sanitárias domiciliares em áreas rurais do Município de São Domingos do Capim/PA.;Normal;;;10/11/2026;;;
@@ -59690,7 +59694,7 @@
 981160;2128146;197697;Pavimentação de estradas vicinais no Município;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;20/12/2028;;;;
 ;2128172;221951;Provisão de 40 unidades habitacionais para o Município de Jaguaré;;;;;;;
 ;2128176;193587;IMPLANTAÇÃO DE SISTEMA DE ABASTECIMENTO DE ÁGUA;;;;;;;
-995537;2128185;196129;CONSTRUÇÃO DE 20 UNIDADES HABITACIONAIS MCMV;Normal;;;;;Não Emitida;
+995537;2128185;196129;CONSTRUÇÃO DE 20 UNIDADES HABITACIONAIS MCMV;Normal;;;;38899;Emitida;2026-12-08
 ;2128188;193592;CONSTRUÇÃO DE 20 UNIDADES HABITACIONAIS MCMV GUARA;;;;;;;
 992411;2128191;193598;MCMV FNHIS SUB 50 BURI;Normal;;;;34508;Emitida;2026-07-01
 992267;2128197;200007;PROVISÃO DE UNIDADES HABITACIONAIS EM NOVO AIRÃO;Normal;;;;;Não Emitida;
@@ -59854,6 +59858,7 @@
 980904;2129581;194567;Mercado Municipal de Rio Grande da Serra/SP;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;26/11/2028;;;;
 ;2129588;212385;TAPIRATIBA E;;;;;;;
 ;2129589;193928;Implantação de Melhorias Sanitárias Domiciliares e;;;;;;;
+980833;2129590;243819;PAVIMENTAÇÃO DE DIVERSAS VIAS;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;11/12/2028;;;;
 994315;2129600;208614;MINHA CASA MINHA VIDA II;Normal;;;;;;
 ;2129601;212376;NANTES F;;;;;;;
 ;2129612;212377;PATROCÍNIO PAULISTA D;;;;;;;
@@ -60507,7 +60512,7 @@
 986832;2135474;224372;Urbanização da Orla do Rio Itapicurú-açú no Município de Filadélfia/BA;Normal;;;15/06/2026;;;
 ;2135479;196184;Execução de obras e Serviços de Engenharia;;;;;;;
 ;2135480;196224;Execução de obras e Serviços de Engenharia;;;;;;;
-988257;2135524;208366;Construção do Centro Cultural Boa Esperança;Normal;;;13/04/2026;;;
+988257;2135524;208366;Construção do Centro Cultural Boa Esperança;Normal;;;13/04/2026;;Não Emitida;
 ;2135525;202157;CENTRO DE COMERCIALIZAÇÃO DE ANIMAIS;;;;;;;
 981394;2135538;221174;Construção de Complexo Esportivo no Município Ubaitaba/BA.;Normal;;;15/04/2026;36848;Emitida;2026-10-26
 986116;2135544;227751;Macro Drenagem Marginal BR040;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Área de Intervenção, Técnica de Engenharia, Licença Ambiental e Plano deSustentabilidade.;30/12/2026;;;;
@@ -60743,7 +60748,7 @@
 986342;2137618;216466;PAC - Encostas II;Normal;;;22/06/2026;;;
 ;2137644;199582;Recuperação de estradas vicinais no município de T;;;;;;;
 ;2137682;196793;Recuperação de 75,60 km de Estradas Vicinais;;;;;;;
-7AAATK;2137684;213246;Construção de 20 unidades habitacionais MCMV FNHIS Sub 50;Normal;;;;;;
+7AAATK;2137684;213246;Construção de 20 unidades habitacionais MCMV FNHIS Sub 50;Normal;;;;;Não Emitida;
 981706;2137686;196796;Pavimentação das estradas vicinais no Município de;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;22/06/2027;;;;
 986537;2137688;226244;Pavimentação Asfáltica e Calçamento ruas Miraflores;Sob Liminar Judicial e Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;16/01/2027;;;;
 981461;2137690;202941;Pavimentação de estradas vicinais no Município Viç;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;26/11/2028;;;;
@@ -61129,7 +61134,7 @@
 988922;2141821;218000;Pavimentação Vila Operária - BR 410;Normal;;;25/05/2026;38385;Emitida;2026-11-23
 983598;2141850;216521;Reforma do Portal e Urbanização da entrada da cidade.;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de sustentabilidade.;27/11/2028;;;;
 983171;2141863;226038;PAVIMENTAÇÃO DE ESTRADAS VICINAIS NO MUNICÍPIO DE TIMBIRAS/MA;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;22/12/2028;;;;
-986535;2141880;217592;PAVIMENTAÇÃO ASFÁLTICA NO MUNICÍPIO DE SÃO ROBERTO-MA;Normal;;;08/04/2026;;;
+986535;2141880;217592;PAVIMENTAÇÃO ASFÁLTICA NO MUNICÍPIO DE SÃO ROBERTO-MA;Normal;;;08/04/2026;;Não Emitida;
 983170;2141881;219534;Pavimentação de estradas vicinais do Município de Ibititá/BA;Normal;;;01/04/2026;;;
 984839;2141893;222645;Construção de pista de cooper entre o Monumento da Seriema e o Monumento do Tatu, na cidade de São Raimundo Nonato/PI.;Normal;;;17/06/2026;;;
 985042;2141910;235608;PAVIMENTAÇÃO DE VIAS URBANAS;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;09/09/2027;;;;
@@ -61674,6 +61679,7 @@
 988028;2148405;236657;REVITALIZAÇÃO DA PRAÇA VALMIR NEVES;Normal;;;26/10/2026;;;
 986638;2148410;207985;Casa da Mulher Brasileira Plano Piloto;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;12/12/2028;;;;
 984603;2148413;233133;OBRA DE AMPLIAÇÃO DE UNIDADE DE ATENÇÃO ESPECIALIZADA EM SAÚDE DE ITAOCARA/RJ;Normal;;;29/07/2026;;;
+984604;2148416;243828;REFORMA DE UNIDADE DE ATENÇÃO ESPECIALIZADA EM SAÚDE;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;30/06/2027;;;;
 985498;2148425;223743;Construção de Quadras Esportivas no Município de Aracitaba;Normal;;;05/05/2026;36881;Emitida;2026-10-26
 ;2148455;203157;Recuperação de Estradas Vicinais;;;;;;;
 ;2148457;203209;Recuperação de Estradas Vicinais no município de S;;;;;;;
@@ -61708,7 +61714,7 @@
 986656;2149017;217642;´PAVIMENTAÇÃO NA ZONA RURAL DO MUNICÍPIO DE CABROBÓ;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;30/04/2028;;;;
 985267;2149023;215281;Pavimentação em vilas de áreas rural no Município de Mucajaí/RR;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;19/12/2028;;;;
 986223;2149025;221254;Construção do Teatro Municipal de Duque de Caxias/RJ;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de sustentabilidade;29/12/2026;;;;
-986463;2149035;238760;Reforma e ampliação do centro cultural;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de sustentabilidade ou declaração;30/06/2027;;;;
+986463;2149035;238760;Reforma e ampliação do centro cultural;Normal;;;08/12/2026;;;
 986754;2149043;223301;Pavimentação de estradas vicinais no Município de Vertente do Lério/PE;Sob Liminar Judicial e Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;31/12/2028;;;;
 985983;2149059;221964;Pavimentação Asfáltica Estrada Geral Fortaleza;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;09/12/2028;;;;
 ;2149083;204359;Pavimentação em Bloco Sextavado;;;;;;;
@@ -61898,7 +61904,7 @@
 986751;2152296;216947;Construção do Espaço Esportivo Comunitário, no Município de José de Freitas/PI.;Normal;;;27/02/2026;35509;Emitida;2026-07-03
 986877;2152303;212045;Espaço Esportivo Comunitário;Normal;;;12/02/2026;36955;Emitida;2026-10-26
 987115;2152304;214430;Construção de Espaço Esportivo Comunitário, no município de Anápolis/GO - Novo PAC.;Normal;;;19/02/2026;36862;Emitida;2026-10-26
-988482;2152305;220960;Reforma da Casa de Cultura José Condé no Município de Caruaru/PE.;Normal;;;06/04/2026;;Não Emitida;
+988482;2152305;220960;Reforma da Casa de Cultura José Condé no Município de Caruaru/PE.;Normal;;;06/04/2026;38892;Emitida;2026-12-08
 987430;2152307;209821;Construção de Espaço Esportivo Comunitário no Município de Presidente Figueiredo/AM;Normal;;;;33905;Emitida;2026-06-29
 ;2152309;205456;Recuperação de Estradas Vicinais em Diversos Municípios;;;;;;;
 987401;2152316;208667;ESPAÇO ESPORTIVO;Normal;;;10/02/2026;33969;Emitida;2026-06-29
@@ -61920,7 +61926,7 @@
 987378;2152372;210170;Construção do Espaço Esportivo Comunitário no município de Itinga do Maranhão/MA;Normal;;;23/12/2025;33619;Emitida;2026-06-25
 987210;2152374;208225;ESPAÇOS ESPORTIVOS COMUNITÁRIOS;Normal;;;08/05/2026;;;
 986853;2152377;209305;Construção do Espaço Esportivo Comunitário, no município de Bayeux - PB;Normal;;;;;Não Emitida;
-987616;2152382;213561;Espaço Esportivo;Normal;;;18/02/2026;;;
+987616;2152382;213561;Espaço Esportivo;Normal;;;18/02/2026;;Não Emitida;
 987185;2152383;207734;Espaço Esportivo Comunitário;Normal;;;27/12/2025;29204;Emitida;2026-03-30
 986617;2152389;207852;Construção do Espaço Esportivo Comunitário;Normal;;;;30570;Emitida;2026-05-08
 987474;2152393;207112;Construção do Espaço Esportivo Comunitário, no município de Areia Branca/RN ( NOVO PAC).;Normal;;;;;Não Emitida;
@@ -62358,7 +62364,7 @@
 988177;2155689;238012;Modernização do Estádio Mané Garrincha;Normal;;;30/09/2026;;;
 988109;2155705;214522;CENTRO ESPORTIVO COMUNITÁRIO;Normal;;;20/02/2026;37175;Emitida;2026-10-26
 ;2155713;209337;Reforma da Praça São João Batista;;;;;;;
-988191;2155716;228312;Construção de Complexo Esportivo no Município de Sobral/CE.;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;30/12/2026;;;;
+988191;2155716;228312;Construção de Complexo Esportivo no Município de Sobral/CE.;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;31/03/2027;;;;
 988643;2155732;216706;ESPAÇO ESPORTIVO COMUNITÁRIO DO BAIRRO DA PASSAGEM;Normal;;;27/02/2026;35830;Emitida;2026-07-03
 ;2155736;207423;Estrada Cervinho;;;;;;;
 992759;2155753;214042;Regularização fundiária urbana do núcleo urbano Coroa do Meio;Normal;;;;;Não Emitida;
@@ -62371,7 +62377,7 @@
 ;2155859;210124;Recuperação de estradas vicinais no município de Presidente Juscelino/MG;;;;;;;
 ;2155872;207436;PAVIMENTAÇÃO ASFÁLTICA COMUNIDADE RURAL LINHA TUROSSI-VILA NOVA EM UMA EXTENSÃO DE 1.580,00M;;;;;;;
 988940;2155889;237995;Beco da Dodô e Avenida Portuária;Normal;;;21/09/2026;;;
-989018;2155896;231735;Urbanização e revitalização da orla do Açude Cachoeiro no Município de Sobral/CE.;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;30/12/2026;;;;
+989018;2155896;231735;Urbanização e revitalização da orla do Açude Cachoeiro no Município de Sobral/CE.;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;31/05/2027;;;;
 989497;2155906;207447;Núcleo de Estudos em aquicultura no Semiárido – NEAPS;Normal;;;;;;
 988854;2155915;225425;Requalificação e melhoria do acesso à Orla da Praia do Cruzeiro;Normal;;;09/06/2026;;;
 ;2155916;210828;Pavimentação de estrada vicinal;;;;;;;
@@ -62397,7 +62403,7 @@
 ;2156221;207558;PAVIMENTAÇÃO ASFALTICA;;;;;;;
 ;2156250;209070;EXECUÇÃO DE ESTRADA VICINAL;;;;;;;
 ;2156253;207554;Pavimentação Estrada Francisco De Barros Accioli De Vasconcelos;;;;;;;
-988809;2156305;208303;Reforma e revitalização do Mercado Municipal Bom Jesus no município de Imperatriz/MA.;Normal;;;14/05/2026;;;
+988809;2156305;208303;Reforma e revitalização do Mercado Municipal Bom Jesus no município de Imperatriz/MA.;Normal;;;14/05/2026;;Não Emitida;
 989381;2156355;237968;Calçamento - Estrada Vicinal (Roça Grande - Itui);Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;29/12/2028;;;;
 989431;2156367;243736;AMPLIAÇÃO DO ESTÁDIO DE FUTEBOL;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;30/06/2027;;;;
 989611;2156376;234410;Construção de Campo de Futebol Society no Município de Inácio Martins/PR;Normal;;;17/08/2026;;;
@@ -63076,7 +63082,7 @@
 ;2164795;211246;Pavimentação de Estradas Vicinais;;;;;;;
 ;2164805;211243;Recuperação de Estradas Vicinais;;;;;;;
 991674;2164808;236171;Aquisição de veículos e equipamentos;Normal;;;22/10/2026;;;
-999859;2164812;211247;REURB Vitória;Cláusula Suspensiva;Termo de Referência;30/11/2026;;;;
+999859;2164812;211247;REURB Vitória;Cláusula Suspensiva;Termo de Referência;12/02/2027;;;;
 991681;2164818;236464;Unidade de Beneficiamento de casca de coco;Normal;;;30/10/2026;;;
 991827;2164831;221374;Construção de Praças no município de Sobral/CE;Normal;;;20/05/2026;;Não Emitida;
 991689;2164834;234325;Remediação de Vazadouro no Município de Silva Jardim;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;30/10/2026;;;;
@@ -63447,6 +63453,7 @@
 992731;2176164;239338;Pavimentação Estrada de Lavras - Etapa 1;Normal;;;03/12/2026;;;
 992549;2176167;233153;Execução de obras e serviços de engenharia em estradas vicinais;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;27/12/2026;;;;
 996572;2176203;221182;Pavimentação de Ruas Urbanas;Normal;;;;33764;Emitida;2026-06-26
+7AAEOC;2176227;243874;PAVIMENTAÇÃO ASSENTAMENTO MANDACARU;;;;;;;
 997095;2176254;223287;Implantação de praça pública e área de lazer no Bairro da Conquista;Normal;;;18/05/2026;34392;Emitida;2026-07-01
 993561;2176263;224915;Conclusão da Rua Coberta e Construção de Banheiros;Normal;;;11/05/2026;37618;Emitida;2026-10-30
 992696;2176274;221871;Construção de Centro do Idoso no Município de São Sebastião do Uatumã/AM;Normal;;;19/06/2026;;;
@@ -63683,7 +63690,7 @@
 ;2184004;235272;Pavimentação asfáltica;;;;;;;
 ;2184008;235017;RECUPERAÇÃO DE ESTRADA;;;;;;;
 ;2184028;220191;Estradas Vicinais;;;;;;;
-995387;2184135;240994;RECAPEAMENTO ÁSFALTICO;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;23/01/2027;;;;
+995387;2184135;240994;RECAPEAMENTO ÁSFALTICO;Normal;;;08/12/2026;;;
 993352;2184179;237160;Reforma e Ampliação de uma quadra poliesportiva;Normal;;;01/10/2026;;;
 993694;2184244;220051;Pavimentação em concreto sextavado em 6 trechos do município;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;12/02/2027;;;;
 995421;2184271;235750;Pavimentação de Vias Urbanas no Município de Aratiba/RS.;Normal;;;25/08/2026;;;
@@ -64042,8 +64049,8 @@
 ;2193937;220848;Execução de Obras e Serviços de Engenharia em Estradas Vicinais;;;;;;;
 ;2193948;220853;pavimentação;;;;;;;
 999329;2193972;235933;Pavimentação de vias (estradas vicinais) na zona rural do Município de Apuiarés/CE;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;10/05/2027;;;;
-997076;2193988;242701;Urbanização da Orla do Municipio de Itupiranga/PA - Orla de Cajazeiras;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;11/03/2027;;;;
-996827;2194003;243784;Escola Indígena da Aldeia Cajueiro de Poranga/CE;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e PLANO DE SUSTENTABILIDADE;28/02/2027;;;;
+997076;2193988;242701;Urbanização da Orla do Municipio de Itupiranga/PA - Orla de Cajazeiras;Normal;;;08/12/2026;;;
+996827;2194003;243784;Escola Indígena Lagoa dos Tapebas II, Caucaia/CE;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e PLANO DE SUSTENTABILIDADE;28/02/2027;;;;
 999199;2194004;226421;Pavimentação Urbana no Município de Uarini/AM.;Normal;;;01/12/2026;;;
 996324;2194020;238422;Execução de obras e serviços de engenharia em estradas vicinais - Implantação de Bueiros Celulares de Concreto;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;30/03/2027;;;;
 994691;2194036;221816;Pavimentação em bloquetes nos distritos de Cruzeiro do Sul;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio, Termo de Referência e Declaração sobre a sustentabilidade do objeto;28/02/2027;;;;
@@ -64361,6 +64368,7 @@
 999183;2201088;227558;Pavimentação Asfáltica em vias urbanas no bairro Vila Albatroz no município de Coronel Sapucaia/MS.;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Declaração sobre sustentabilidade do objeto.;17/03/2027;;;;
 ;2201101;223877;Manutenção e Recuperação de Estradas Vicinais de Juvenilia / MG;;;;;;;
 997848;2201127;231771;Construção de Escola de Ensino Fundamental I (1º ao 5º ano), no Município de Porto Grande/AP;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;10/03/2027;;;;
+995869;2201191;243849;PAVIMENTAÇÃO DE ESTRADAS VICINAIS NO MUNICÍPIO DE CARNAUBAIS/RN;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio, Termo de Referência e DECLARAÇÃO SOBRE A SUSTENTABILIDADE DO OBJETO;27/02/2027;;;;
 ;2201272;229862;Estradas Vicinais São Sebastião do passé;;;;;;;
 7AAEVX;2201276;236953;Pavimentação de diversas ruas no perímetro urbano do município de Itaquitinga - PE;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;24/05/2027;;;;
 996513;2201313;236816;Construção de passagem molhada no Município de Varjota/CE;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;27/02/2027;;;;
@@ -64499,7 +64507,7 @@
 998522;2206613;243241;Pavimentação de Estrada Vicinal no Distrito de Santa Terezinha;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de sustentabilidade;21/04/2027;;;;
 7AAABV;2206620;232603;QUALIFICACAO VIARIA;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;16/08/2027;;;;
 998702;2206667;234199;Construção de Pontes;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;16/04/2027;;;;
-999212;2206688;241800;Urbanização da Orla do Rio São Francisco no município de Ponto Chique/MG;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de sustentabilidade;23/04/2027;;;;
+999212;2206688;241800;Urbanização da Orla do Rio São Francisco no município de Ponto Chique/MG;Normal;;;08/12/2026;;;
 997193;2206700;240202;Calçamento Linha Bonita e Rincão Seco;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;08/03/2027;;;;
 999163;2206716;235120;Pavimentação de Vias Públicas urbanas de Forquilhinha nos Bairros Vila Franca, Nova York e Santa Libera;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;10/03/2027;;;;
 ;2206727;225088;Pavimentação Pico;;;;;;;
@@ -64543,6 +64551,7 @@
 999026;2207557;240573;Revitalização da Praça dos Ipês no Município de Bela Vista/MS;Normal;;;10/11/2026;;;
 7AABBS;2207572;233045;PAVIMENTAÇÃO RUA CARLINDA BRAGA;Normal;;;23/07/2026;;;
 998248;2207596;237791;Reforma da Praça Antônio de Souza Nunes no município de Santana do Seridó/RN.;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;23/06/2027;;;;
+997481;2207603;243870;PAVIMENTAÇÃO DE ESTRADAS VICINAIS NO MUNICÍPIO DE ALTO SANTO – CE;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;13/08/2027;;;;
 997151;2207633;229303;URBANIZAÇÃO na PRAÇA PÚBLICA, Centro do Mun. de Nova Bréscia.;Liminar Judicial;;;10/06/2026;34600;Emitida;2026-07-02
 ;2207647;225428;RECUPERAÇÃO DE ESTRADAS VICINAIS;;;;;;;
 7AAACK;2207650;239904;Pavimentação em Paralelepípedo.;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Plano de sustentabilidade.;21/04/2027;;;;
@@ -64641,7 +64650,7 @@
 ;2208965;225981;Execução de obras e serviços de recuperação, manutenção e conservação de estradas vicinais no município de Mirassol D’Oeste - MT;;;;;;;
 997933;2208996;241292;Pavimentação de estradas vicinais no Município de Bequimão/MA;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;15/03/2027;;;;
 999125;2209000;229569;PAVIMENTAÇÃO EM VIAS PÚBLICAS;Normal;;;15/07/2026;;;
-7AABDY;2209014;242865;Execução de obras de pavimentação em vias urbanas no município de Tuparetama/PE;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;30/03/2027;;;;
+7AABDY;2209014;242865;Execução de obras de pavimentação em vias urbanas no município de Tuparetama/PE;Normal;;;08/12/2026;;;
 7AAAGT;2209019;243316;Pavimentação Asfáltica e Sinalização na Rua Do Comércio;Normal;;;02/12/2026;;;
 7AAKIL;2209036;239991;Pavimentação intertravado de ruas urbanas no município de Canavieiras/BA - Segunda Etapa do Jardim Burundanga;;;;;;;
 998022;2209041;237881;Execução de obras e serviços de engenharia em estradas vicinais.;;;;;;;
@@ -64809,7 +64818,7 @@
 7AAAAW;2212600;242628;Pavimentação em intertravados de diversas ruas do loteamento José Cassiano em São José do Egito/PE;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;25/03/2027;;;;
 999732;2212645;227365;AMPLIAÇÃO DO CAMPO DE FUTEBOL MUNICIPAL;Normal;;;09/11/2026;;;
 998061;2212646;239405;REFORMA DE UNIDADE DE ATENÇÃO ESPECIALIZADA EM SAÚDE;Normal;;;04/11/2026;;;
-998504;2212647;233320;Pavimentação de Estradas Vicinais no Município de Vista Serrana/PB;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio, Termo de Referência e DECLARAÇÃO SOBRE A SUSTENTABILIDADE DO OBJETO;18/03/2027;;;;
+998504;2212647;233320;Pavimentação de Estradas Vicinais no Município de Vista Serrana/PB;Normal;;;08/12/2026;;;
 ;2212656;228448;ESTRELA CIRCULAR – Estruturação de Sistema Alimentar Resiliente Integrando Governança, Produção, Logística e Compostagem em Território Pós-Desastre;;;;;;;
 998062;2212658;239995;CENTRO DE ESPECIALIDADES MÉDICAS;Normal;;;13/11/2026;;;
 998066;2212671;239588;REFORMA HOSPITAL LORENA PARODE;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;06/04/2027;;;;
@@ -64871,7 +64880,7 @@
 7AAAEI;2213239;228447;Execução de obras e serviços de engenharia em estradas vicinais;Normal;;;;;;
 7AAAZK;2213271;239190;Recapeamento asfáltico de vias urbanas no município de Santo Cristo/RS;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;24/03/2027;;;;
 999479;2213275;241862;Pavimentação de estrada vicinal no Município de Varjota/CE;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio, Termo de Referência e DECLARAÇÃO SOBRE A SUSTENTABILIDADE DO OBJETO;21/04/2027;;;;
-7AAERX;2213296;234310;PAVIMENTAÇÃO ASFÁLTICA COM TSD NA ESTRADA MUNICIPAL MARIA ALICE CANABRAVA;;;;;;;
+7AAERX;2213296;234310;PAVIMENTAÇÃO ASFÁLTICA COM TSD NA ESTRADA MUNICIPAL MARIA ALICE CANABRAVA;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;01/09/2027;;;;
 999913;2213307;229734;Recuperação de Estradas Vicinais no Município de Maracás/BA;Normal;;;;;;
 998806;2213342;227848;PAVIMENTAÇÃO BLOCO SEXTAVADO EM ESTRADAS VICINAIS EM PEDRO AFONSO - TO;Normal;;;09/11/2026;;;
 999556;2213352;239230;Modernização da Quadra Poliesportiva;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;31/05/2027;;;;
@@ -64879,7 +64888,7 @@
 ;2213421;227330;CONSTRUÇÃO DE PONTE DE RIU BUGRE;;;;;;;
 999743;2213434;237843;Revitalização da Praça Esportiva no Município de Maracaju/MS.;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;30/03/2027;;;;
 7AAEBK;2213451;229678;Recapeamento no município de Buriti Alegre-Go.;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;29/06/2027;;;;
-7AAEBF;2213457;242380;Recapeamento no município de Turvelândia-Go.;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;21/06/2027;;;;
+7AAEBF;2213457;242380;Recapeamento no município de Turvelândia-Go.;Normal;;;08/12/2026;;;
 7AAJGP;2213471;241651;Pavimentação em Piso Intertravado e Obras de arte corrente na Rua Diego Mendes, no Município de Ocara/CE.;;;;;;;
 999624;2213477;231710;Modernização de Quadras Esportivas, no Município de São Desidério/BA.;Normal;;;09/09/2026;;;
 999672;2213484;235896;PAVIMENTAÇÃO DA ESTRADA GERAL EGP 09 - SANTA MANOELA;Normal;;;22/10/2026;;;
@@ -64919,6 +64928,7 @@
 999347;2213909;229727;Aquisição de Caminhão Caçamba Basculante 6x4 e Equipamentos Agrícolas para Atendimento das Demandas do Município de Juara/MT.;Normal;;;;;;
 ;2213916;227506;Pavimentação de vias urbanas;;;;;;;
 7AAAXJ;2213928;241514;Mercado de Artesanato;Normal;;;04/12/2026;;;
+7AAEXS;2213936;243850;Pavimentação em vias urbanas do Município de Aracati/CE (Pavimentação Beira Rio).;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;29/07/2027;;;;
 999718;2213939;234440;51000;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e PLANO DE SUSTENTABILIDADE;12/05/2027;;;;
 7AADQX;2213957;237029;Pavimentação de acesso à Região Histórica da Pedra Pintada no município de Barão de Cocais/MG;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de sustentabilidade;26/07/2027;;;;
 7AAAAZ;2213973;239133;Pavimentação e Qualificação viária no Perímetro Urbano do Município;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;25/03/2027;;;;
@@ -64954,6 +64964,7 @@
 999910;2214523;229716;Execução de Obras e Serviços de Engenharia em Estradas Vicinais;Normal;;;;;;
 7AAIQU;2214524;241284;Monte Santo;;;;;;;
 7AABBP;2214526;227863;Execução de obras de pavimentação de vias públicas no perímetro urbano do município de Fervedouro;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;24/03/2027;;;;
+999396;2214540;243811;PAVIMENTAÇÃO DA ESTRADA MUNICIPAL JM 255, COM EXTENSÃO DE 700 METROS;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;22/03/2027;;;;
 7AABEF;2214579;231718;PAVIMENTAÇÃO EM BLOQUETES;Normal;;;30/06/2026;;;
 999812;2214580;234413;Modernização da Praça de Esportes no Município de Pimenta/MG.;Normal;;;07/08/2026;;;
 999720;2214589;233862;Alambrado estádio;Normal;;;03/08/2026;38091;Emitida;2026-11-13
@@ -64999,7 +65010,7 @@
 7AAJSU;2215203;237371;Sistema Circular de Allimentação;;;;;;;
 7AAJYW;2215212;239582;Núcleo AgroSan Curio Messejana;;;;;;;
 7AAAHR;2215222;229918;Recuperação de estradas vicinais;;;;;;;
-;2215226;240200;Pavimentação asfáltica na rua Helena Chaves do município de Canavieiras-BA.;;;;;;;
+7AAKUT;2215226;240200;Pavimentação asfáltica na rua Helena Chaves do município de Canavieiras-BA.;;;;;;;
 999946;2215281;236923;Construção do Espaço Esportivo;Normal;;;02/10/2026;;;
 7AAANU;2215290;242126;Duplicação do Perímetro Rural da Avenida Bernardo Sayão - Acesso ao IFTO;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;07/07/2027;;;;
 7AAFJS;2215292;238222;PAVIMENTAÇÃO EM VIAS URBANAS;;;;;;;
@@ -65008,8 +65019,8 @@
 7AAGMK;2215356;240100;Pavimentação da Rua Guilherme Schneider Sobrinho;Normal;;;04/11/2026;;;
 7AAAHZ;2215359;233670;Pavimentação de Vias Urbanas no município de Alto Parnaíba/MA;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;15/04/2027;;;;
 ;2215362;243792;PAVIMENTAÇÃO ACESSO AO SÍTIO QUEIMADAS;;;;;;;
-7AAAES;2215365;241545;PORTAL DE ENTRADA DA CIDADE DE ITACARAMBI;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de sustentabilidade;13/04/2027;;;;
-999942;2215367;241286;Modernização complexo esportivo:Campo Society Quadra de Areia Pista de Skate e Cobertura Arquibancada;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;30/03/2027;;;;
+7AAAES;2215365;241545;PORTAL DE ENTRADA DA CIDADE DE ITACARAMBI;Normal;;;08/12/2026;;;
+999942;2215367;241286;Modernização complexo esportivo:Campo Society Quadra de Areia Pista de Skate e Cobertura Arquibancada;Normal;;;08/12/2026;;;
 7AADDX;2215388;228058;Implantação de dois portais turísticos no município de Pindamonhangaba;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de sustentabilidade e declaração de interesse turístico;29/06/2027;;;;
 7AADOO;2215399;230118;PAVIMENTAÇÃO ASFÁLTICA - BOM FIM E ARRUDÃO;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;18/05/2027;;;;
 999714;2215411;241873;Modernizacao do estádio;Normal;;;01/12/2026;;;
@@ -65070,7 +65081,7 @@
 999612;2216546;241412;Pavimentação em Pedras Irregulares da Estrada Linha Formosa;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;19/03/2027;;;;
 999542;2216550;235806;Pavimentação de estradas vicinais - Estrada das Pedras (zona rural), Três Marias/MG;Normal;;;03/11/2026;;;
 7AADKE;2216554;240779;Infraestrutura Viária na rua Konoi Endo no município de Suzano - SP;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;27/04/2027;;;;
-7AAAID;2216644;231465;Execução de obras de pavimentação de estradas vicinais;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;21/05/2027;;;;
+7AAAID;2216644;231465;EXecução de obras de pavimentação de estradas vicinais - Distrito Airões  - trecho 4;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;21/05/2027;;;;
 999500;2216665;232859;pavimentação em bloquetes na Comunidade dos Melos;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;16/03/2027;;;;
 7AAEII;2216678;228604;Projeto São Miguel Arcanjo;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade.;28/05/2027;;;;
 7AADUK;2216682;235602;Pavimentação urbana com blocos de concreto em vias públicas do Município de Pedro Osório/RS.;Normal;;;08/09/2026;38218;Emitida;2026-11-18
@@ -65121,7 +65132,7 @@
 7AAHTG;2217152;237201;PAVIMENTAÇÃO BLOCO SEXTAVADO;;;;;;;
 7AADOX;2217166;228705;pavimentação em bloquete das seguintes vias publicas - rua Edgar de Oliveira Costa, Jose Oliveira de Castro e Cicero Vasconcellos.;Normal;;;24/08/2026;38781;Emitida;2026-12-03
 7AAAKY;2217170;242985;Elaborao do projeto de engenharia (levantamento topogrfico planialtimtrico, projeto de terraplenagem, projeto de implantao e reviso da planilha oramentria) para a construo de Complexo Esportivo Comunitrio no municpio de Santana do Ipanema/AL;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de sustentabilidade;27/04/2027;;;;
-7AAJGK;2217178;228698;Rua Rio de Janeiro;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e declaração de sustentabilidade;25/11/2026;;;;
+7AAJGK;2217178;228698;Rua Rio de Janeiro;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e declaração de sustentabilidade;25/08/2027;;;;
 7AADLL;2217192;239927;Recapeamento em diversas ruas do Município de Severinia/SP;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de sustentabilidade.;18/05/2027;;;;
 7AABBT;2217208;237645;Pavimentação em Vias Urbanas do Município de Penaforte – CE;Normal;;;16/10/2026;;;
 7AAFKX;2217277;233341;RECAPEAMENTO ASFÁLTICO EM DIVERSAS RUAS DO MUNICIPIO DE SUD MENNUCCI;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de sustentabilidade;27/08/2027;;;;
@@ -65208,7 +65219,7 @@
 7AABUI;2218906;243382;Construção e equipagem da Casa da Mulher Brasileira no Município de Almenara - MG;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de sustentabilidade;09/04/2027;;;;
 7AAGHN;2218922;229879;Microssistema Comunitário de Abastecimento de Água;;;;;;;
 7AAEZB;2218933;240837;Pavimentação de Diversas Ruas - 2 mi - MP;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;28/06/2027;;;;
-7AAANJ;2219006;241645;Construções de Pontes;;;;;;;
+7AAANJ;2219006;241645;Construções de Pontes;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;07/09/2027;;;;
 7AADUZ;2219016;241708;Pavimentação Urbana;Normal;;;01/12/2026;;;
 7AABFN;2219018;241111;CONSTRUÇÃO DA FEIRA DO PRODUTOR;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;14/06/2027;;;;
 7AADVJ;2219036;241952;PAVIMENTAÇÃO RUA JULIO SKALSKI;Cláusula Suspensiva;Projeto de Engenharia;23/04/2027;;;;
@@ -65217,11 +65228,12 @@
 ;2219231;233669;Adequação de Estradas Vicinais no município de Itinga do Maranhão/MA;;;;;;;
 7AAAYS;2219240;230676;Pavimentação de estradas vicinais do Município de Piracuruca - PI.;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;25/06/2027;;;;
 7AABHX;2219265;233551;Modernização Areninha - Jardim Olga;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e PLANO DE SUSTENTABILIDADE;30/03/2027;;;;
+7AAEZA;2219312;243851;PAVIMENTAÇÃO;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;31/05/2027;;;;
 7AADUG;2219341;235393;Execução de recapeamento asfáltico em vias do perímetro urbano do município de Xaxim/SC.;Normal;;;18/08/2026;;;
 7AABJY;2219342;237903;Execução de Obras e Serviços de Engenharia em Estradas Vicinais.;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;30/04/2027;;;;
 7AAEXM;2219378;238148;Recapeamento Jardim Ipê;Normal;;;22/10/2026;;;
 7AAALY;2219396;243715;PAVIMENTAÇÃO DE ESTRADAS VICINAIS NO MUNICÍPIO DE BELÉM DO PIAUÍ/PI;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;04/06/2027;;;;
-7AAANQ;2219401;242602;PAVIMENTAÇÃO EMAC 211 LINHA ALVES;;;;;;;
+7AAANQ;2219401;242602;PAVIMENTAÇÃO EMAC 211 LINHA ALVES;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;08/09/2027;;;;
 ;2219424;229633;Pavimentação Comunidade Pedra Redonda;;;;;;;
 ;2219425;229635;Execução de obras e serviços de engenharia em estradas vicinais.;;;;;;;
 ;2219429;230292;Pavimentação de Estradas Vicinais;;;;;;;
@@ -65239,7 +65251,7 @@
 7AAEFH;2219703;242250;CENTRO DE APOIO AO TURISTA - CAT DE MODELO;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;04/05/2027;;;;
 7AABUN;2219717;236074;Passarela Orla da Ilha;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e PLANO DE SUSTENTABILIDADE;03/04/2027;;;;
 7AAFKT;2219749;241247;Pavimentação da Rua Artur Zarling - Trecho 01;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Declaração de Sustentabilidade;31/05/2027;;;;
-7AAEXK;2219770;241155;Recapeamento Asfáltico - 1 mi - MP;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;28/06/2027;;;;
+7AAEXK;2219770;241155;Recapeamento Asfáltico - 1 mi - MP;Normal;;;08/12/2026;;;
 7AADVG;2219799;237905;Pavimentação de vias urbanas no Município de Iguatu/CE;Normal;;;09/10/2026;;;
 ;2219812;230011;“RECUPERAÇÃO DE ESTRADAS VICINAIS NAS VICINAIS PITINGA, 51 E JEREMIAS, NO MUNICÍPIO DE JACUNDÁ/PA”;;;;;;;
 ;2219814;229751;PAVIMENTAÇÃO DE TRECHO DE ESTRADA VICINAL;;;;;;;
@@ -65303,7 +65315,7 @@
 7AAGEI;2221194;230674;PAVIMENTAÇÃO ASFÁLTICA E IMPLANTAÇÃO DE CALÇADAS - RUA JUVENAL FELICIANO BITENCOURT;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;28/05/2027;;;;
 7AADWP;2221215;233141;Reforma do Anfiteatro Municipal e do Museu de Arqueologia;;;;;;;
 7AABDS;2221230;240806;1ª Etapa - Pavimentação Asfáltica trecho entre as Comunidades de Santa Terezinha e São Roque;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;27/04/2027;;;;
-;2221267;242977;PAVIMENTAÇÃO COM PEDRAS IRREGULARES NO PERÍMETRO URBANO DO MUNICÍPIO DE CONDOR/RS;;;;;;;
+7AAKUN;2221267;242977;PAVIMENTAÇÃO COM PEDRAS IRREGULARES NO PERÍMETRO URBANO DO MUNICÍPIO DE CONDOR/RS;;;;;;;
 ;2221294;234211;Pavimentação em Bloquete no Município de Lagoa Grande do Maranhão/MA;;;;;;;
 7AAEXU;2221352;235085;PAVIMENTAÇÃO URBANA;;;;;;;
 ;2221417;232474;Recape Rua Alberto Borelli;;;;;;;
@@ -65337,7 +65349,7 @@
 7AAETM;2222109;230798;Calçadas Acessíveis Marina/Mirante;Normal;;;;;;
 7AAEXI;2222127;242668;Calçadão da Abolição;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;10/08/2027;;;;
 7AAFIW;2222134;237390;Pavimentação de Ruas-Trecho da Rua Maria Virgínia Correa;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;18/05/2027;;;;
-;2222161;230657;Pavimentação Rua Homero Ortiz Marcondes;;;;;;;
+7AAKUP;2222161;230657;Pavimentação Rua Homero Ortiz Marcondes;;;;;;;
 7AABTO;2222175;231068;ESTRADA DE ILHA GRANDE;Normal;;;;;;
 7AAESV;2222234;237378;Recapeamento Jd. Longatto;Normal;;;17/09/2026;;;
 7AAEIB;2222298;233885;Balneário Barragem Fonte Velha;Normal;;;14/10/2026;;;
@@ -65406,7 +65418,7 @@
 7AAETA;2224671;233009;recapeamento asfaltico em diversas vias;Normal;;;18/09/2026;;;
 7AACXL;2224693;232390;Reforma e Construção de Centros Comunitários e Aquisição de Equipamentos;Cláusula Suspensiva;Projeto de Engenharia, Licenciamento Ambiental Prévio e Termo de Referência;03/11/2026;;;;
 7AACDN;2224694;240022;PAVIMENTAÇÃO POVOADO PONTES;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;14/07/2027;;;;
-;2224715;239026;Pavimentação Asfáltica em várias vias urbanas;;;;;;;
+7AAKUY;2224715;239026;Pavimentação Asfáltica em várias vias urbanas;;;;;;;
 7AADJD;2224725;242085;"Pavimentação do Acesso ao ""Parque Fazenda da Luz""";Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;30/04/2027;;;;
 7AACGL;2224816;231529;Pavimentação em estradas vicinais rurais no Município de Pindamonhangaba;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;25/08/2027;;;;
 ;2224848;242810;IMPLANTAÇÃO DO DECK E QUADRA DE BEACH TENNIS, ORLA CACHOEIRA DOURADA;;;;;;;
@@ -65423,7 +65435,7 @@
 ;2225265;232085;CASCALHAMENTO DE ESTRADAS VICINAIS;;;;;;;
 7AAJGG;2225267;231733;Execução de Obra de Pavimentação;;;;;;;
 7AAJCI;2225280;239983;Reforma de Campo e Construção de Quadra Poliesportiva;;;;;;;
-;2225281;241108;PAVIMENTAÇÃO EM BLOCOS DE CONCRETO E DRENAGEM PLUVIAL;;;;;;;
+7AAKUS;2225281;241108;PAVIMENTAÇÃO EM BLOCOS DE CONCRETO E DRENAGEM PLUVIAL;;;;;;;
 7AACLB;2225292;240915;Pavimentação em estradas vicinais com passagem molhada;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;28/04/2027;;;;
 ;2225297;232250;CASCALHAMENTO DE ESTRADAS VICINAIS;;;;;;;
 7AADRI;2225328;234917;Revitalização do Parque Atalaia;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;20/07/2027;;;;
@@ -65482,6 +65494,7 @@
 7AAGKC;2227282;236646;PAVIMENTAÇÃO DE ESTRADAS VICINAIS NO MUNICÍPIO DE POCONÉ;;;;;;;
 7AAGNN;2227303;238009;Pavimentação de Estradas Vicinais no Município de Xique-Xique/BA;;;;;;;
 ;2227324;232336;PAVIMENTAÇÃO ASFÁLTICA DE VIAS VICINAIS;;;;;;;
+7AAEPY;2227325;243824;CONSTRUÇÃO DO CENTRO DE REFERENCIA DE ASSISTENCIA SOCIAL - CRAS;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;29/07/2027;;;;
 ;2227346;232357;PAVIMENTAÇÃO ASFÁLTICA DE VIAS VICINAIS;;;;;;;
 7AAFZL;2227366;232403;Construção de Centro Dia no Município de Taquaritinga/SP;;;;;;;
 7AAEUD;2227377;236927;Implantação de Pavimentação em vias públicas urbanas no Município de Nova Palma – RS;Normal;;;17/09/2026;;;
@@ -65508,9 +65521,9 @@
 7AAESF;2228946;241621;PAVIMENTAÇÃO RURAL;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;24/08/2027;;;;
 7AAEMA;2228967;232786;RECONSTRUÇÃO DA PRAÇA PADRE GERALDO MAGALHÃES;Normal;;;;;;
 ;2228985;232745;nnnnn;;;;;;;
-7AAFCJ;2228986;236323;Pavimentação de Estrada Vicinais;;;;;;;
+7AAFCJ;2228986;236323;Pavimentação de Estrada Vicinais;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;08/09/2027;;;;
 7AAEJH;2228992;235616;Reforma e readequação do entorno do Mercado Central;;;;;;;
-7AAFCF;2229019;242660;Pavimentação de Estradas Vicinais;;;;;;;
+7AAFCF;2229019;242660;Pavimentação de Estradas Vicinais;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;02/09/2027;;;;
 7AADHS;2229061;242463;PAVIMENTAÇÃO;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;20/05/2027;;;;
 7AAFWH;2229112;239503;Pavimentação de Estrada Vicinais;;;;;;;
 7AAFAG;2229200;235625;PAVIMENTAÇÃO DE TRECHO V - ESTRADA CAMPO DO MEIO - ENTRE OS KM 7 E 8;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;01/09/2027;;;;
@@ -65524,7 +65537,7 @@
 ;2229496;236501;Pavimentação Estrada Rural Guaraipos - JBS;;;;;;;
 7AAEAG;2229572;239754;Modernização do Estádio de Futebol no Município de Mombaça/CE.;Normal;;;17/11/2026;;;
 7AAGNO;2229607;234823;Execução de obras e serviços de engenharia em estradas vicinais;;;;;;;
-;2229615;237479;Drenagem e Pavimentação em Parte da Rua Alvaro Gonçalves, Distrito da California;;;;;;;
+7AAKUQ;2229615;237479;Drenagem e Pavimentação em Parte da Rua Alvaro Gonçalves, Distrito da California;;;;;;;
 7AAEJV;2229708;237883;Construção e equipagem do Centro de Referência da Mulher Brasileira Tipo III no Município de São José do Egito/PE.;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;12/05/2027;;;;
 ;2229747;233016;Execução de obras e serviços de engenharia em estradas vicinais no município de Município de Camocim/CE.;;;;;;;
 7AAFGF;2229761;239327;Pavimentação de estrada vicinal;;;;;;;
@@ -65534,7 +65547,7 @@
 7AAGMW;2229983;238506;Pavimentação urbana no Município de Chaves/PA.;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;28/06/2027;;;;
 7AAEDL;2229986;236215;Construção de Areninha no Município de Penaforte/CE;Normal;;;09/10/2026;;;
 7AAEDK;2230012;243239;Reforma de Ginásio Poliesportivo no Município de Penaforte/CE.;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;14/05/2027;;;;
-;2230136;233136;Recape MinCidades 2;;;;;;;
+7AAKUR;2230136;233136;Recape MinCidades 2;;;;;;;
 ;2230193;233275;PAV. ASFÁLTICA ESTRADA CAXIAS;;;;;;;
 ;2230459;233232;Recuperação da UR 101 na localidade do Plano Alto no município de Uruguaiana;;;;;;;
 7AAJDO;2230543;233655;CORREDOR BRS ORLA;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de sustentabilidade - Declaração sobre a sustentabilidade do objeto;18/08/2027;;;;
@@ -65611,7 +65624,7 @@
 7AAEPT;2235293;236619;NEUROCIRURGIA;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;31/05/2027;;;;
 ;2235441;234650;Aquisição de Maquinas e Equipamentos para o Município de Rio Negro/MS;;;;;;;
 7AAGRB;2235454;242754;Pavimentação de Estradas Vicinais no Município de São Gonçalo do Pará/MG;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;18/06/2027;;;;
-;2235596;234719;Aquisição de Motoniveladora;;;;;;;
+7AAKTI;2235596;234719;Aquisição de Motoniveladora;;;;;;;
 ;2235690;234762;Pavimentação de estrada vicinal da comunidade do Pernambuco;;;;;;;
 ;2235732;234855;Pavimentação Bonfim a Belo Vale (Trecho I);;;;;;;
 7AAJGV;2235876;235176;PAVIMENTAÇÃO DISTRITO INDUSTRIAL;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Declaração do Plano de Sustentabilidade;16/08/2027;;;;
@@ -65625,6 +65638,7 @@
 7AAJVT;2236836;243617;PAVIMENTAÇÃO ASFÁLTICA NA RUA ALBERTO SABIN;;;;;;;
 ;2236910;236141;ASFALTO LINHA SETE SETEMBRO;;;;;;;
 7AAFGP;2236995;235357;Reforma hospital e maternidade da Aldeia;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;09/07/2027;;;;
+7AAFGX;2237006;243817;"REFORMA DO HOSPITAL MUNICIPAL ""SÃO JOÃO BATISTA""";Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;27/08/2027;;;;
 ;2237119;236934;Implantação de Sistema de Esgotamento Sanitário no Município de Buritirama/BA.;;;;;;;
 ;2237238;236380;ASFALTO LINHA MATRIZ;;;;;;;
 ;2237256;238179;Ampliação da Feira do Produtor de Marau/RS;;;;;;;
@@ -65667,7 +65681,7 @@
 7AAGUG;2240530;237111;Execução de obras e serviços de engenharia em estradas vicinais - Costas;;;;;;;
 7AAHFZ;2240540;237105;CALÇAMENTO RURAL NA ESTRADA DO SAPÉ;Normal;;;;;;
 7AAGSE;2240555;237068;Execução de obras e serviços de engenharia em estradas vicinais.;;;;;;;
-7AAHCT;2240563;237515;Execução de Obras e Serviços de Engenharia em estrada vicinal no município de Maracanaú/CE;;;;;;;
+7AAHCT;2240563;237515;Execução de Obras e Serviços de Engenharia em estrada vicinal no município de Maracanaú/CE;Cláusula Suspensiva;Projeto de Engenharia e Licenciamento Ambiental Prévio;08/09/2027;;;;
 7AAGWX;2240591;237340;Execução de obras ou serviços de engenharia em estradas vicinais;;;;;;;
 7AAIFJ;2240596;237547;PAVIMENTAÇÃO DE ESTRADA VICINAL NO MUNICIPIO DE MEDEIROS/MG;;;;;;;
 7AAGSQ;2240598;237088;Pavimentação em CBUQ da estrada de São José de Macaúbas;Cláusula Suspensiva;Projeto de Engenharia e Licenciamento Ambiental Prévio;01/09/2027;;;;
@@ -65841,17 +65855,19 @@
 ;2262544;242645;Ladeira Rio do Peixe/Cascalheira, no Município de Eunápolis/BA;;;;;;;
 7AAKNH;2263395;243154;CONSTRUÇÃO DE NOVO MÓDULO FLUTUANTE E REFORMA DO CAIS FLUTUANTE, INCLUINDO PONTE DE ACESSO, CORRENTES, PIERS, AMARRAS, CABEÇOS, BERÇOS E DEMAIS ESTRUTURAS;;;;;;;
 ;2263570;243284;Convenio Prefeitura de Camaçari - Novo PAC Áreas da União;;;;;;;
-;2263810;243233;Pavimentação de Estradas Vicinais;;;;;;;
+7AAKUH;2263810;243233;Pavimentação de Estradas Vicinais;;;;;;;
 7AAKLE;2263878;242927;Pavimentação de Vias Rurais no Município de Ribeirão/PE.;;;;;;;
 ;2264227;242956;PONTE SOBRE O RIO PESQUEIRO, DIVISA SUL BRASIL;;;;;;;
 ;2264332;243606;EXECUÇÃO DE OBRAS E SERVIÇOS DE ENGENHARIA EM ESTRADAS VICINAIS;;;;;;;
 7AAKKF;2264356;242993;Regularização Fundiária Urbana do Complexo do Piçarro;;;;;;;
 ;2265042;243232;Recuperação de Estradas Vicinais de Marechal Deodoro/AL;;;;;;;
 ;2265044;243266;PAVIMENTAÇÃO ESTRADA REPRESA;;;;;;;
+;2265082;243813;Execução de obras e serviços de engenharia em estradas vicinais;;;;;;;
 ;2265191;243234;Adequação e Pavimentação de Estradas Vicinais – Marechal Deodoro/AL;;;;;;;
 ;2265230;243294;VIA 2;;;;;;;
 ;2265263;243268;Execução de obras e serviços de engenharia em estradas vicinais.;;;;;;;
 ;2265786;243485;Estrada Vicinal Povoado Prata - Povoado Taboa;;;;;;;
+;2266194;243863;ILUMINAÇÃO IRAPE-CHAVANTES;;;;;;;
 ;2266308;243520;Recuperação de infraestrutura de vias públicas urbanas no Município de Águas da Prata/SP.;;;;;;;
 ;2266387;243562;Pavimentação Santa Maria;;;;;;;
 ;2266519;243605;Pavimentação asfáltica e recapeamento;;;;;;;
