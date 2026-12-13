@@ -51727,9 +51727,9 @@
 969602;2016852;206241;BRT CACHOEIRINHA;Normal;;;27/03/2026;;;
 968368;2016858;181094;SES APODI;Normal;;;12/03/2026;34872;Emitida;2026-07-02
 969046;2016860;203486;Micro e Macrodrenagem Riacho das Porteiras;Normal;;;16/12/2025;;Não Emitida;
-968999;2016863;196279;Melhorias e Ampliação do SAA - Município de Jordão;Normal;;;08/12/2025;;;
+968999;2016863;196279;Melhorias e Ampliação do SAA - Município de Jordão;Normal;;;08/12/2025;;Não Emitida;
 969050;2016866;161247;INTERVENSÕES EM ARROIOS - MACRODRENAGEM URBANA;Normal;;;29/04/2026;;;
-969001;2016874;184870;Ampliação e Melhorias SAA no município de Capixaba;Normal;;;08/12/2025;;;
+969001;2016874;184870;Ampliação e Melhorias SAA no município de Capixaba;Normal;;;08/12/2025;;Não Emitida;
 969146;2016876;182311;Macrodrenagem no entorno do Colégio Estadual Prof.;Normal;;;04/06/2025;32384;Emitida;2026-06-12
 968998;2016885;165483;Melhorias e Ampliação do SAA, em Senador Guiomard.;Normal;;;01/12/2025;;;
 969874;2016886;189235;Elaboração de Projetos de Engenharia;Normal;;;12/01/2026;;Não Emitida;
@@ -52515,7 +52515,7 @@
 970587;2031825;176119;PROJETO DE ENGENHARIA;Normal;;;01/12/2025;;;
 974521;2031828;182683;Produção de Unidades Habitacionais;Normal;;;10/10/2025;;;
 ;2031829;166445;Porto Indústria-Verde;;;;;;;
-974621;2031832;176337;PROJETO DE ENGENHARIA;Normal;;;02/12/2025;;Não Emitida;
+974621;2031832;176337;PROJETO DE ENGENHARIA;Normal;;;02/12/2025;39087;Emitida;2026-12-12
 970299;2031835;187252;Construção de unidades habitacionais;Normal;;;03/08/2025;27592;Emitida;2026-02-19
 974569;2031836;185135;CONSTRUÇÃO DE 25 UNIDADES HABITACIONAIS;Normal;;;13/10/2025;35158;Emitida;2026-07-03
 970592;2031837;176210;PROJETO DE ENGENHARIA;Normal;;;18/11/2025;;;
@@ -53921,6 +53921,7 @@
 976017;2070562;232848;Pavimentação no município de Palmeiras de Goiás - Go.;Normal;;;21/07/2026;;;
 974962;2070571;189627;Reforma do Estádio Municipal José Jacinto;Normal;;;01/09/2025;;;
 ;2070632;181093;Conexão Mar de Minas iluminada.;;;;;;;
+983036;2070642;244204;Reforma e modernização da Praça Monsenhor Antônio Fagundes;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de sustentabilidade;30/04/2027;;;;
 ;2070661;181238;Revitalização de Estradas Vicinais;;;;;;;
 975798;2070673;213311;Reforma e Modernização de Praça Pública no município de Nova Ponte/MG.;Normal;;;04/05/2026;34212;Emitida;2026-06-30
 976218;2070710;206330;Pavimentação no município de Santa Helena de Goias - Go.;Normal;;;25/02/2026;35998;Emitida;2026-07-03
@@ -56927,7 +56928,7 @@
 986912;2116180;198298;CONSTRUÇÃO DE 20 UH NO MUNCIPIO DE ESTRELA/AL;Normal;;;;34974;Emitida;2026-07-02
 ;2116185;192946;Construção de 20 Unidades Habitacionais;;;;;;;
 ;2116187;192731;Esgotamento Sanitário em Áreas Rurais;;;;;;;
-990514;2116195;199287;MCMV Habitacional Nova Luzitânia 20 Unidades;Normal;;;;;Não Emitida;
+990514;2116195;199287;MCMV Habitacional Nova Luzitânia 20 Unidades;Normal;;;;39089;Emitida;2026-12-12
 983428;2116200;191814;FNHIS SUB 50 - 20 Unidades Habitacionais;Normal;;;;;Não Emitida;
 978298;2116204;205940;Pavimentação de estradas vicinais no municipio de São Luís Gonzaga do Maranhão/MA;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;01/12/2028;;;;
 980565;2116209;221655;Calçadas em Concreto;Normal;;;08/04/2026;32623;Emitida;2026-06-16
@@ -56944,7 +56945,7 @@
 ;2116245;194875;CONJUNTO RESIDENCIAL RECANTO DO SOL;;;;;;;
 992230;2116253;194402;CONSTRUÇÃO DE CASAS - MCMV FNHIS SUB 50;Normal;;;;34605;Emitida;2026-07-02
 ;2116254;211976;Construção de 20 Unidades Habitacionais;;;;;;;
-991996;2116259;203808;MCMV Habitacional Gastão Vidigal 20 Unidades;Normal;;;;;Não Emitida;
+991996;2116259;203808;MCMV Habitacional Gastão Vidigal 20 Unidades;Normal;;;;39088;Emitida;2026-12-12
 978607;2116262;218826;PAVIMENTAÇÃO ASFALTICA RODOVIA ALCIDES SERAFIM;Normal;;;22/05/2026;;;
 980530;2116264;223780;Pavimentação em Paralelepípedo e Drenagem de Ruas Localizadas na Zona Urbana do Município de Tabira - PE;Normal;;;28/10/2026;;;
 980189;2116267;234682;REFORGA DE GINÁSIO POLIESPORTIVO EM BARRA DE SÃO JOÃO;Normal;;;18/11/2026;;;
@@ -64362,6 +64363,7 @@
 997582;2200517;236799;Pavimentação de Estradas Vicinais (Ladeiras) no interior do município de Senhor do Bonfim/BA - Etapa 2;Normal;;;04/11/2026;;;
 997462;2200537;240614;Pavimentação em vias públicas da zona urbana;Normal;;;29/10/2026;;;
 995193;2200544;240747;PAVIMENTAÇÃO EM ESTRADAS VICINAIS NO MUNICÍPIO DE BELÉM DO PIAUÍ/PI;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;28/01/2027;;;;
+998620;2200568;244205;REQUALIFICAÇÃO DA PRAÇA 7 DE SETEMBRO;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;22/07/2027;;;;
 995430;2200577;234972;Construção de pontes no Município de Bom Jesus do Tocantins/TO;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;07/05/2027;;;;
 998694;2200584;226773;Maquinas;Normal;;;;;;
 995154;2200599;225336;Execução de obras e serviços de engenharia em estradas vicinais;;;;;;;
@@ -65067,6 +65069,7 @@
 ;2215362;243792;PAVIMENTAÇÃO ACESSO AO SÍTIO QUEIMADAS;;;;;;;
 7AAAES;2215365;241545;PORTAL DE ENTRADA DA CIDADE DE ITACARAMBI;Normal;;;08/12/2026;;;
 999942;2215367;241286;Modernização complexo esportivo:Campo Society Quadra de Areia Pista de Skate e Cobertura Arquibancada;Normal;;;08/12/2026;;;
+;2215371;244203;CONSTRUÇÃO DE MERCADO PÚBLICO - DISTRITO DE ESTACADA;;;;;;;
 7AADDX;2215388;228058;Implantação de dois portais turísticos no município de Pindamonhangaba;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de sustentabilidade e declaração de interesse turístico;29/06/2027;;;;
 7AADOO;2215399;230118;PAVIMENTAÇÃO ASFÁLTICA - BOM FIM E ARRUDÃO;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;18/05/2027;;;;
 999714;2215411;241873;Modernizacao do estádio;Normal;;;01/12/2026;;;
