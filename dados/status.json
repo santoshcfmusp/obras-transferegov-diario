@@ -1,21 +1,21 @@
 {
-  "ultima_execucao_utc": "2026-12-13T14:44:23+00:00",
+  "ultima_execucao_utc": "2026-12-14T15:29:38+00:00",
   "linhas_consolidadas": 65952,
   "fontes": {
     "convenio": {
       "arquivo": "siconv_convenio.zip",
       "linhas": 289913,
-      "sha256_zip": "e7721402f004eab2f76388960acd210e21097a719f7eb4ece1387890e734372f"
+      "sha256_zip": "77d9a291b5d03371ec66e8d12b99709b83d210169ca26ca6b3bdf2c176223010"
     },
     "projeto": {
       "arquivo": "siconv_projeto_basico_acffo_modulo_empresas.zip",
       "linhas": 65918,
-      "sha256_zip": "1ddaf560a0b32ab6b9b28be6ffb47cd18bd2905ffcc677bda0e10991ca5d38d3"
+      "sha256_zip": "d20ddaf9b3efaf47ee54418e30acf18de955a2088ac034f3b98752839317191e"
     },
     "aio": {
       "arquivo": "siconv_inst_cont_proposta_aio_modulo_empresas.zip",
       "linhas": 34027,
-      "sha256_zip": "7a96ff932ad68e9ee3432ca8b662aa7009e8cfd162b34d925d8f0db099702ba6"
+      "sha256_zip": "98a3e49f1a99478a54987f64407a5ae89d965e90f14cb0a338cea5c6a7b28ddd"
     }
   }
 }
