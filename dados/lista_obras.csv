@@ -52513,7 +52513,7 @@
 974197;2031816;183019;CONSTRUÇÃO DE UNIDADES HABITACIONAIS NO MUNICIPIO;Normal;;;17/08/2025;28613;Emitida;2026-03-16
 974620;2031817;176230;PROJETO DE ENGENHARIA;Normal;;;17/11/2025;39255;Emitida;2026-12-16
 974498;2031824;183682;MCMV - Vila dos Servidores;Normal;;;06/10/2025;31344;Emitida;2026-05-27
-970587;2031825;176119;PROJETO DE ENGENHARIA;Normal;;;01/12/2025;;;
+970587;2031825;176119;PROJETO DE ENGENHARIA;Normal;;;01/12/2025;;Não Emitida;
 974521;2031828;182683;Produção de Unidades Habitacionais;Normal;;;10/10/2025;;Não Emitida;
 ;2031829;166445;Porto Indústria-Verde;;;;;;;
 974621;2031832;176337;PROJETO DE ENGENHARIA;Normal;;;02/12/2025;39087;Emitida;2026-12-12
@@ -65009,6 +65009,7 @@
 7AAAGE;2213721;229911;Execução de obras e serviços de engenharia em estradas vicinais;Normal;;;;;;
 7AAASJ;2213733;229652;Pavimentação em piso intertravado com bloco sextavado - Corrego Geronídio;Normal;;;22/09/2026;;;
 7AAALC;2213774;238120;Implantação da Iluminação de Destaque na Ponte Estaiada Mário Covas no Município de Paulicéia/SP.;Cláusula Suspensiva;Titularidade de Área e Licenciamento Ambiental Prévio;14/04/2027;;;;
+999369;2213775;244795;Modernização do Estádio de Futebol;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;29/04/2027;;;;
 999746;2213789;240263;Reforma CDC Parque Regina;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de sustentabilidade;26/03/2027;;;;
 ;2213790;230390;Pavimentação Intertravada Eleotério;;;;;;;
 ;2213800;230091;Estradas Vicinais;;;;;;;
@@ -65641,7 +65642,7 @@
 7AADWG;2227791;243557;MODERNIZAÇÃO DO ESTÁDIO MUNICIPAL DE FUTEBOL DE BAIXIO/CEARÁ;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia e Licenciamento Ambiental Prévio;11/05/2027;;;;
 ;2227880;232686;Recuperação de Estradas Vicinais;;;;;;;
 7AAFVU;2228014;240194;PAVIMENTAÇÃO MDIR 2026;Cláusula Suspensiva;Titularidade de Área, Projeto de Engenharia, Licenciamento Ambiental Prévio e Plano de Sustentabilidade;06/07/2027;;;;
-;2228157;244794;Calçamento e drenagem - R. Cel. M. de Marins, R. Willian Miranda de Oliveira e Praça Bom Jesus - Areias/SP;;;;;;;
+;2228157;244794;Pavimentação asfáltica e recapeamento asfáltico das vias urbanas danificadas de Areias/SP;;;;;;;
 ;2228304;232671;Recuperação de Estradas Vicinais;;;;;;;
 ;2228305;232676;Recuperação de Estradas Vicinais;;;;;;;
 ;2228306;232684;Recuperação de Estradas Vicinais;;;;;;;
